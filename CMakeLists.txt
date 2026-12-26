@@ -166,9 +166,13 @@ elseif(ANDROID)
     set(${v} 1 CACHE INTERNAL "")
   endforeach()
   # mod pack import (runtime/src/android/archive.cpp): zip, RAR 4/5 and 7z archives, read only, no crypto
+  set(LIBARCHIVE_EXTRA_ARGS)
+  if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.24)
+    list(APPEND LIBARCHIVE_EXTRA_ARGS DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
+  endif()
   FetchContent_Declare(libarchive URL https://www.libarchive.org/downloads/libarchive-3.8.12.tar.xz
                        URL_HASH SHA256=eee4c0cd98fd69ca77fa1d8aaca8fc5ecbb93551f3f577ab4fa81cee86faa950
-                       DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
+                       ${LIBARCHIVE_EXTRA_ARGS})
   foreach(opt ENABLE_MBEDTLS ENABLE_NETTLE ENABLE_OPENSSL ENABLE_LIBB2 ENABLE_LZ4 ENABLE_LZO ENABLE_ZSTD ENABLE_BZip2
               ENABLE_LIBXML2 ENABLE_EXPAT ENABLE_PCREPOSIX ENABLE_PCRE2POSIX ENABLE_LIBGCC ENABLE_CNG ENABLE_TAR ENABLE_CPIO ENABLE_CAT
               ENABLE_UNZIP ENABLE_XATTR ENABLE_ACL ENABLE_ICONV ENABLE_TEST ENABLE_INSTALL ENABLE_COVERAGE ENABLE_WERROR)
