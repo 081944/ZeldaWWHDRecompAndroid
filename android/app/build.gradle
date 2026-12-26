@@ -40,7 +40,7 @@ android {
         disable 'MissingTranslation'
     }
     compileSdk 36
-    ndkVersion '27.2.12479018'
+    ndkVersion(project.findProperty('wwhdNdkVersion')?.toString() ?: '29.0.14206865')
 
     defaultConfig {
         applicationId 'org.wwhdrecomp.app'

@@ -377,6 +377,8 @@ wwhd_hooks_end:
     endif()
   elseif(WWHD_DEVICE_RECOMP)
     message(FATAL_ERROR "WWHD_DEVICE_RECOMP needs LLVM in ${WWHD_LLVM_DIR} (tools/android/build-llvm.sh)")
+  else()
+    target_sources(wwhd PRIVATE runtime/src/recomp/program.cpp)
   endif()
 
   set(lic "TLoZ:TWW HD Recompiled: an unofficial fan project, not affiliated with or endorsed by Nintendo.\n")

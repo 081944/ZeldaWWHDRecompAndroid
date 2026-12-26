@@ -119,7 +119,7 @@ void set_loot_worn(bool helmet, bool chest, int defencePercent) {
 }
 }  // namespace mods
 
-extern "C" void f_023F51D4_orig(Cpu* c);
+extern "C" __attribute__((weak)) void f_023F51D4_orig(Cpu* c);
 extern "C" void hook_023F51D4(Cpu* c) {
     const int d = mods::g_defence;
     if (d > 0 && c->f[1].ps0 < 0) {
@@ -128,7 +128,7 @@ extern "C" void hook_023F51D4(Cpu* c) {
         mods::g_carry = want - take;
         c->f[1].ps0 = -take;
     }
-    f_023F51D4_orig(c);
+    if (f_023F51D4_orig) f_023F51D4_orig(c);
 }
 
 // The armour's models. Link's draw (023D9820) notes each model it has entered here (023D9340); once his hands are noted

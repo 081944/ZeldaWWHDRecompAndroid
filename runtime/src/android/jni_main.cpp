@@ -16,6 +16,7 @@
 #include <thread>
 #include <vector>
 
+#include "../aspect.h"
 #include "../audio_out.h"
 #include "../disc/wud.h"
 #include "../disc/wua.h"
