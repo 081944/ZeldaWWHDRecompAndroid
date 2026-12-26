@@ -300,7 +300,7 @@ final class SongPanel {
 
     /** a line of text in the game's message font (as its message windows), centred or from the left */
     private void drawText(Canvas c, String s, float px, float py, int color, boolean centred, Runnable redraw) {
-        if (!GameFont.MSG.isReady(host.getContext(), redraw)) {
+        if (!GameFont.MSG.isReady(host.getContext(), redraw) || !GameFont.MSG.hasAll(s)) {
             text.setTextSize(TEXT * k * 0.8f);
             text.setColor(color);
             text.setTextAlign(centred ? Paint.Align.CENTER : Paint.Align.LEFT);

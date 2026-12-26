@@ -203,6 +203,7 @@ final class GameFont {
         if (sheets == null) return false;
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
+            if (ch == '\n' || ch == '\r') continue;
             if (ch != '?' && glyph(ch) == fallback) return false;
         }
         return true;

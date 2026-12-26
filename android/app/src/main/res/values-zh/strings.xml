@@ -1,0 +1,2189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- touch hints (GameHint): *...* shows in orange -->
+    <string name="hint_ok">知道了！</string>
+    <string name="hint_never">不再显示这些提示</string>
+    <string name="hint_mg_board">*点击棋盘上的方格*进行瞄准。\n你可以滑动手指切换其他方格。\n*抬起手指*即可开火！</string>
+    <string name="hint_mg_puzzle">*点击空位同行或同列的拼图块*\n将其滑入空位，或将其*拖向空位*。\n整行或整列会一起移动！</string>
+    <string name="hint_mg_mail">*点击带有信件对应标志的格位*\n即可完成分拣！</string>
+    <string name="hint_mg_cannon">在屏幕上*拖动*以瞄准大炮。\n*轻点*即可开火！</string>
+    <string name="hint_mg_auction">*轻点屏幕任意位置*\n即可加价竞拍！</string>
+    <string name="hint_mg_choice">要作答时，直接*点击你想选的选项*即可。</string>
+    <string name="hint_mg_number">*上下滑动*更改数字，\n*左右滑动*切换位数。\n确认数字无误后*轻点*即可！</string>
+    <string name="hint_mg_shop">*点击商品*可近距离查看。\n*再次点击*即可购买！</string>
+    <string name="hint_mg_figure">*拖动*可旋转手办。\n双指*捏合或展开*可缩放查看细节！</string>
+    <string name="hint_mg_conduct">在*左半屏*按住手指切换拍号：\n偏左为 4/4 拍，偏右为 6/4 拍，不按为 3/4 拍。\n在*右半屏拖动*即可指挥！</string>
+    <string name="hint_mg_conduct_pad">*右侧面板*：轻点或滑向音符标志\n即可朝对应方向挥动风之杖。\n*左侧面板*：轻点选择拍号（4/4、3/4、6/4）！</string>
+    <string name="hint_mg_wind">沿罗盘*拖动蓝色箭头*\n选择风向。\n然后轻点*绿色按钮*！</string>
+    <string name="hint_mg_warpmap">*轻点旋风*选择航行目的地。\n*再次轻点*即可出发！</string>
+    <string name="hint_leaf_glide">滑翔时：*轻点树叶按钮*\n收起树叶下落；下落过程中再次轻点\n可继续滑翔。\n*按住按钮*可在空中挥动树叶！</string>
+    <string name="hint_ring">*按住道具按钮*可通过轮盘选择道具：\n*滑向目标道具*后*松手*即可。\n短按仍按原方式使用道具。\n各类袋子也会以独立轮盘打开！</string>
+    <string name="hint_wind_dial">小地图上的*风向盘*会显示当前风向。\n从风向盘*滑动*即可立刻朝该方向转向风向。\n手柄操作：*按住 −*，*推动右摇杆*，然后松开 −。</string>
+    <string name="hint_songs_button">按住*麦克风按钮*（或 *L* 键），唱出、哼出\n或吹出你已学会的乐曲。\n结束后*松手*：林克便会演奏！</string>
+    <string name="hint_songs_auto">唱出、哼出或吹出你已学会的乐曲：\n*麦克风*正在聆听！\n在*最后一个音符*后稍作停顿即可。</string>
+    <string name="hint_songs_try">想先*试一试*吗？按住麦克风按钮\n并哼唱：屏幕会显示你唱出的每个*音符*。\n练习时林克不会实际演奏。</string>
+    <string name="hint_try_yes">试试看！</string>
+    <string name="hint_try_no">暂不</string>
+    <string name="song_play_now">已识别 *%1$s*！\n现在要正式演奏吗？再唱一次，\n林克就会演奏这首乐曲。</string>
+    <string name="song_play_yes">正式演奏！</string>
+    <string name="song_play_no">继续练习</string>
+    <!-- options menu -->
+    <string name="cheat_apply">应用</string>
+    <string name="cheat_bags">填满袋子</string>
+    <string name="cheat_bags_done">战利品袋与鱼饵袋已填满。</string>
+    <string name="cheat_bags_hint">获得战利品袋与鱼饵袋（若尚未拥有），所有战利品 ×99，填满鱼饵与希欧伊梨</string>
+    <string name="cheat_figurines">集齐任天堂画廊手办</string>
+    <string name="cheat_figurines_hint">解锁卡洛夫制作的全部手办。之后卡洛夫会像通关后一样离开工作室</string>
+    <string name="cheat_figurines_done">全部手办均已陈列于画廊中。</string>
+    <string name="cheat_figurines_member">请先成为任天堂画廊会员：给卡洛夫看一张彩色照片。</string>
+    <string name="cheat_dungeon">地图、指南针与头目钥匙（当前迷宫）</string>
+    <string name="cheat_dungeon_done">已获得当前迷宫的地图、指南针与头目钥匙。</string>
+    <string name="cheat_inf_ammo">无限弓箭与炸弹</string>
+    <string name="cheat_inf_bags">无限鱼饵与战利品</string>
+    <string name="cheat_inf_bags_hint">用掉的鱼饵和希欧伊梨会自动恢复，战利品数量保持 99</string>
+    <string name="cheat_inf_breath">无限游泳体力</string>
+    <string name="cheat_inf_breath_hint">游泳体力条保持满格：林克在深水中不会力竭或下沉</string>
+    <string name="cheat_one_hit">一击必杀</string>
+    <string name="cheat_one_hit_hint">敌人一击即倒（带有独立机制的头目除外）</string>
+    <string name="cheat_fast_push">快速推箱</string>
+    <string name="cheat_fast_push_hint">石块与木箱的推动速度约为原来的 2.5 倍，且立即开始移动</string>
+    <string name="cheat_inf_health">无限生命</string>
+    <string name="cheat_inf_magic">无限魔力</string>
+    <string name="cheat_inf_rupees">无限卢比</string>
+    <string name="cheat_items">获取全部道具</string>
+    <string name="cheat_items_done">已获取全部道具。</string>
+    <string name="cheat_items_hint">全部背包道具、光之箭、彩色写生盒、力量手镯、4 个空瓶、99 支箭与 99 颗炸弹</string>
+    <string name="cheat_key">添加一把小钥匙（当前迷宫）</string>
+    <string name="cheat_key_done">已添加一把小钥匙。</string>
+    <string name="cheat_moon_anims">随机升空动作</string>
+    <string name="cheat_moon_anims_hint">每次升空从 14 种姿势中随机选取，而非仅使用两种跳跃姿势</string>
+    <string name="cheat_moon_fly">飞行速度</string>
+    <string name="cheat_moon_jump">月球跳</string>
+    <string name="cheat_moon_jump_hint">按住对应按键即可升空，用左摇杆控制方向。若与「随时跳跃」共用同一手柄按键，则优先触发月球跳</string>
+    <string name="opt_jump_button">手柄按键</string>
+    <string name="opt_jump_button_hint">触屏模式下有独立按钮。若占用游戏中已使用的手柄按键，其原功能会移至其他按键，或移除对应道具键</string>
+    <string name="opt_jump_clash">%1$s 在游戏中对应 %2$s。若同时绑定 %3$s，按下后会同时触发两者。</string>
+    <string name="opt_jump_clash_move">移动：%1$s 将移至 %2$s。</string>
+    <string name="opt_jump_clash_nofree">没有剩余的空闲手柄按键可供 %1$s 使用。</string>
+    <string name="opt_jump_clash_remove">移除：不再有手柄按键对应 %1$s；无法通过手柄使用该槽位道具（其他道具键不受影响）。</string>
+    <string name="opt_jump_clash_remove_ring">移除：不再有手柄按键对应 %1$s；道具轮盘中仍保留其原有功能（风之杖、大炮、打捞臂）。</string>
+    <string name="opt_jump_move">移动</string>
+    <string name="opt_jump_remove">移除</string>
+    <string name="opt_jump_move_l1">移至 L1</string>
+    <string name="opt_jump_move_down">移至十字键下</string>
+    <string name="opt_jump_clash_extra">移至 L1 / 十字键下：%1$s 改为绑定到该按键并保留道具，道具页槽位也会显示新按键。此后 L1 将不再对应 Wii U 的 L 键（无法用于道具页翻页或乐曲麦克风）；十字键下在非游玩状态下仍保持原功能。</string>
+    <string name="cheat_moon_nofall">无坠落伤害</string>
+    <string name="cheat_moon_nofall_hint">飞行后落地不会受到任何伤害</string>
+    <string name="cheat_moon_rise">上升速度</string>
+    <string name="cheat_songs">学会全部乐曲</string>
+    <string name="cheat_songs_done">已学会全部乐曲。</string>
+    <string name="cheat_stats">20 颗心、双倍魔力、5000 卢比</string>
+    <string name="cheat_stats_done">已获得 20 颗心、双倍魔力与 5000 卢比。</string>
+    <string name="cheat_stats_hint">同时恢复满生命与满魔力</string>
+    <string name="cheat_sword">装备大师之剑与镜盾</string>
+    <string name="cheat_sword_done">已装备大师之剑与镜盾，持续至下次重新读取存档。</string>
+    <string name="cheat_sword_hint">持续至下次重新读取存档</string>
+    <string name="cheat_triforce">集齐三角力量碎片</string>
+    <string name="cheat_triforce_done">已集齐全部三角力量碎片。</string>
+    <string name="cheats_about">这些作弊项会修改你当前游玩的存档（源自原项目）。读取存档后生效，在游戏内保存即可保留效果。</string>
+    <string name="cheats_story_about">⚠️ 剧情相关作弊可能会改变或破坏剧情流程：游戏可能会跳过或重复教学及剧情触发事件。请先备份到备用存档。</string>
+    <string name="cheats_story_confirm">此操作可能会改变或破坏剧情流程。请先备份到备用存档。确定要应用吗？</string>
+    <string name="controller_pro">Wii U Pro 手柄</string>
+    <string name="controls_classic">经典</string>
+    <string name="controls_flexible">灵活</string>
+    <string name="dev_off">开发者选项已关闭</string>
+    <string name="dev_on">开发者选项已开启（模组标签页：传送）</string>
+    <string name="drc_in_layout">跟随屏幕布局</string>
+    <string name="drc_second_display">副屏显示</string>
+    <string name="drc_shape_fill">铺满屏幕</string>
+    <string name="drc_shape_original">原始 16:9</string>
+    <string name="dyn_res_down_to">最低降至 %1$s×（%2$s）</string>
+    <string name="fg_about">使用 Lossless Scaling 的帧生成技术，在游戏原本的 30 fps 帧之间插入补帧。你需要自行提供已安装的 Lossless Scaling 中的 Lossless.dll 文件（Steam 路径：steamapps/common/Lossless Scaling），将其复制到本设备后在此选择。开启帧生成会使画面延迟约一帧。</string>
+    <string name="fg_dll_tested_hint">已安装：经测试的版本</string>
+    <string name="fg_dll_untested_hint">已安装：未经测试的版本（画面可能出现异常）</string>
+    <string name="fg_error">帧生成无法工作：%1$s</string>
+    <string name="fg_multiplier_item">×%1$d（%2$d fps）</string>
+    <string name="fg_multiplier_item_over">×%1$d（%2$d fps：超出屏幕刷新率，不生成补帧）</string>
+    <string name="fg_performance">性能</string>
+    <string name="fg_quality">画质（GPU 负载更高）</string>
+    <string name="gpu_driver_about">在 Adreno GPU 上，游戏可使用非系统自带的 Vulkan 驱动，例如 Mesa Turnip 构建版或更新的高通驱动。请使用 AdrenoTools 格式的驱动包（包含 meta.json 和驱动文件的 .zip 压缩包），与其他模拟器通用。更换驱动后需重启生效；若无法启动，下次启动将自动回退至系统驱动。</string>
+    <string name="gpu_driver_fell_back">无法加载 %1$s，当前已改用系统驱动。下次启动将切回系统驱动。</string>
+    <string name="gpu_driver_install">安装驱动包…</string>
+    <string name="gpu_driver_install_hint">包含 meta.json 与驱动文件的 .zip 包</string>
+    <string name="gpu_driver_remove">移除</string>
+    <string name="gpu_driver_running">当前运行：%1$s</string>
+    <string name="gpu_driver_system">系统驱动</string>
+    <string name="gpu_driver_system_hint">设备自带的驱动程序</string>
+    <string name="gpu_driver_use">使用</string>
+    <string name="interp_fps">%d fps（插值）</string>
+    <string name="interp_off">30 fps（原版）</string>
+    <string name="fps_generated">60 fps（帧生成）</string>
+    <string name="opt_about">关于</string>
+    <string name="opt_aniso">16× 各向异性过滤</string>
+    <string name="opt_ao">环境光遮蔽</string>
+    <string name="opt_ao_hires">全分辨率遮蔽深度</string>
+    <string name="opt_area_blur">高分辨率平滑模糊</string>
+    <string name="opt_area_blur_hint">在超过 1.5x 分辨率时，使游戏的光照与泛光模糊覆盖范围与 720p 一致，消除地面物体周围的细密网格</string>
+    <string name="opt_bloom">泛光强度</string>
+    <string name="opt_bloom_hint">高亮区域周围的光晕效果。100% 与原版一致</string>
+    <string name="opt_distant_shadows">远景阴影</string>
+    <string name="opt_distant_shadows_hint">远处的阴影效果。关闭后可降低森林和开阔场景的 GPU 负载，适合性能较弱的手机</string>
+    <string name="opt_aspect">画面比例</string>
+    <string name="opt_auto_slot">自动存档 %1$d</string>
+    <string name="opt_auto_state">自动即时存档</string>
+    <string name="opt_auto_state_hint">游玩时在后台自动保存即时存档，不中断游戏，轮流写入两个自动槽位</string>
+    <string name="opt_back">返回</string>
+    <string name="opt_bench">自动检测最佳设置</string>
+    <string name="opt_bench_hint">对当前设备进行简短测试并自动应用对应预设（游戏将重启）</string>
+    <string name="opt_buttons">手柄按键</string>
+    <string name="opt_buttons_custom">自定义</string>
+    <string name="opt_buttons_default">默认</string>
+    <string name="opt_buttons_hint">设置各手柄按键对应的 Wii U 按键</string>
+    <string name="opt_buttons_note">先选择一个 Wii U 按键，再按下对应的手柄按键。若目标按键已被占用，两者将互换位置，确保每个 Wii U 按键都有映射。为「随时跳跃」和「月球跳」指定游戏中正在使用的按键时会先弹出提示。Home / Guide 键以及长按 Select 始终用于打开菜单，且菜单内始终按物理位置操作。</string>
+    <string name="opt_buttons_press">请按下要分配给 %1$s 的手柄按键（当前：%2$s）。\n\n按 Home / Guide 或「取消」可保持不变。</string>
+    <string name="opt_buttons_reset">恢复默认</string>
+    <string name="opt_extra_l1">将 L1 设为道具键</string>
+    <string name="opt_extra_l1_hint">接管原手柄上的 X、Y 或 R 道具键（若该键绑有跳跃则会互换），同步接管其道具、道具页槽位与道具轮盘。此后 L1 不再对应 Wii U 的 L 键：无法在道具页翻页，也不能作为乐曲麦克风按键。</string>
+    <string name="opt_extra_down">将十字键下设为道具键</string>
+    <string name="opt_extra_down_hint">效果同 L1，但仅在游玩时生效；菜单中仍作为十字键下使用。在道具页中，按住 ZL 再按十字键下可将光标处的道具装备到该按键。</string>
+    <string name="opt_slot_labels">道具键名称</string>
+    <string name="opt_slot_labels_hint">显示在游戏按钮和 GamePad 道具槽位上的名称。自动：触屏时显示 A1、A2、A3，使用手柄时显示实际对应的按键</string>
+    <string-array name="slot_labels">
+        <item>自动</item>
+        <item>A1、A2、A3</item>
+        <item>X、Y、R（游戏原版）</item>
+    </string-array>
+    <!-- the controller setup (ControllerSetup) -->
+    <string name="cs_title">配置手柄</string>
+    <string name="cs_menu_hint">分步引导：按键功能说明、推荐布局与实测体验</string>
+    <string name="cs_no_controller">未检测到已连接的手柄。请先连接手柄（或按下其任意按键）后重试。</string>
+    <string name="cs_buttons_for">当前手柄：%1$s</string>
+    <string name="cs_offer_title">发现新手柄</string>
+    <string name="cs_offer_text">已连接 %1$s。\n\n要现在配置吗？只需几步即可了解各按键在游戏中的功能并获取推荐布局（包含「随时跳跃」方案）。之后随时可在「控制 › 配置手柄」中修改。</string>
+    <string name="cs_offer_never">不再询问</string>
+    <string name="cs_offer_later">稍后</string>
+    <string name="cs_offer_yes">开始配置</string>
+    <string name="cs_intro">%1$s\n\n游戏本身仅识别 Wii U GamePad，其每个按键都会映射到你手柄上的一个按键。映射可自由调整，且每个手柄会独立保存配置。\n\n游玩时，游戏除 L 键和十字键下以外的按键都会用到。因此「随时跳跃」和「月球跳」既可共用 L 键（L1 / LB），也可占用游戏原有按键：被占用的原功能会移至 L 键，若占用道具键则可将其移除。</string>
+    <string name="cs_next">下一步</string>
+    <string name="cs_letters_title">手柄右侧按键字母（%1$d/4）</string>
+    <string name="cs_letters_first">你手柄右侧四个按键上印着什么字母？不同品牌的排列各异，部分手柄还支持互换。\n\n请按下印有 %1$s 的按键。\n\n设置后，游戏道具键和 GamePad 道具槽会显示你手柄上的字母，电视画面上的按键也会按你手柄的实际位置排列。</string>
+    <string name="cs_letters_next">请按下印有 %1$s 的按键。</string>
+    <string name="cs_letters_none">无字母</string>
+    <string name="cs_letters_keep">保持不变</string>
+    <string name="cs_letters_not_face">这不是右侧的四个功能键之一。</string>
+    <string name="cs_letters_taken">该按键已设为 %1$s。</string>
+    <string name="cs_place_text">印有 %1$s 的按键在哪个位置？\n\n电视画面上的游戏按键将按你手柄的实际位置绘制。</string>
+    <string name="cs_place_south">下（南）</string>
+    <string name="cs_place_east">右（东）</string>
+    <string name="cs_place_north">上（北）</string>
+    <string name="cs_place_west">左（西）</string>
+    <string name="cs_place_marks">任天堂 %1$s · Xbox %2$s · PlayStation %3$s</string>
+    <string name="cs_face_title">右侧功能键</string>
+    <string name="cs_face_text">右侧四个功能键应如何映射？\n\n按位置：与 Wii U GamePad 一致。下方键挥剑（Wii U 的 B），右侧键互动（A）。无论选哪种，道具键都会显示你手柄上的字母。\n\n按字母：手柄的 A 对应游戏 A（互动），B 对应挥剑，X 和 Y 分别对应道具键 A2 和 A1。</string>
+    <string name="cs_face_letters">按字母</string>
+    <string name="cs_face_position">按位置</string>
+    <string name="cs_preset_title">按键布局</string>
+    <string name="cs_preset_text">选择一个初始方案，之后仍可单独调整任意按键。</string>
+    <string name="cs_preset_original">原版布局</string>
+    <string name="cs_preset_original_text">所有按键与 Wii U 一致。「随时跳跃」与「月球跳」（开启时）分配在游玩时不用的 L1 / LB 键上。</string>
+    <string name="cs_preset_takeoff">用道具键跳跃（移除该道具键）</string>
+    <string name="cs_preset_takeoff_text">将「随时跳跃」放在一个道具键（A1、A2 或 A3）上并移除该道具键：无法再通过手柄使用该槽位道具，其余两个道具键保留。同时开启「随时跳跃」。</string>
+    <string name="cs_preset_tol">任意键跳跃（原功能移至 L 键）</string>
+    <string name="cs_preset_tol_text">将「随时跳跃」放在你选择的任意按键（例如右侧功能键）上，其原功能移至 L1 / LB，不丢失任何操作。同时开启「随时跳跃」。若占用道具键，L1 将成为该道具键，Wii U 原 L 键将无手柄映射（道具页翻页与乐曲麦克风）。</string>
+    <string name="cs_jump_title">选择跳跃键</string>
+    <string name="cs_jump_takeoff">请按下要设为跳跃的道具键：%1$s（A1）、%2$s（A2）或 %3$s（A3）。\n\n开启「月球跳」时也会使用同一个按键。</string>
+    <string name="cs_jump_tol">请按下要设为跳跃的按键（例如右侧功能键）。其原功能将移至 L1 / LB。\n\n开启「月球跳」时也会使用同一个按键。</string>
+    <string name="cs_jump_not_item">%1$s 对应游戏的 %2$s，不是道具键，无法移除。</string>
+    <string name="cs_jump_not_menu">%1$s 用于打开菜单，请选择其他按键。</string>
+    <string name="cs_try_title">按键测试</string>
+    <string name="cs_try_text">按下手柄上的各个按键，对应功能会在屏幕上亮起。按住 %1$s 完成配置，按 %2$s 返回修改。单个按键可在「控制 › 手柄按键」中微调。</string>
+    <string name="cs_change">修改</string>
+    <string name="cs_done">完成</string>
+    <string name="cs_nothing">无</string>
+    <string name="cs_select_hold">长按：打开本应用菜单</string>
+    <string name="cs_tag_jump">跳跃</string>
+    <string name="cs_tag_moon">月球跳</string>
+    <string name="cs_takeoff_ring">开启道具轮盘后，十字键方向（不含游玩时不用的下方向）也可用作跳跃：风之杖、大炮与打捞臂均已收入轮盘。</string>
+    <string name="cs_jump_not_item_ring">%1$s 对应游戏的 %2$s，既非道具键也非道具轮盘包含的十字键方向，无法移除。</string>
+    <string name="cs_in_ring">亦在道具轮盘中</string>
+    <string name="cs_taken_off">未绑定按键：%1$s</string>
+    <string name="cs_ring_off_warn">已没有任何手柄按键对应 %1$s（此前因开启道具轮盘而让位给跳跃）。关闭道具轮盘后，手柄将无法使用其功能：请前往「控制 › 手柄按键」重新绑定，或重新运行「控制 › 配置手柄」。</string>
+    <string-array name="cs_wiiu_actions">
+        <item>互动（对话、开启、举起）</item>
+        <item>挥剑</item>
+        <item>道具键 A2</item>
+        <item>道具键 A1</item>
+        <item>游玩时未使用</item>
+        <item>道具键 A3</item>
+        <item>锁定目标</item>
+        <item>蹲下、举盾</item>
+        <item>未使用</item>
+        <item>暂停、GamePad 画面</item>
+        <item>加速移动（模组设为 L3 时）</item>
+        <item>第一人称视角</item>
+        <item>风之杖</item>
+        <item>游玩时未使用</item>
+        <item>大炮（航行）</item>
+        <item>打捞臂（航行）</item>
+    </string-array>
+    <string name="opt_cancel">取消</string>
+    <string name="opt_capture">截取单帧画面</string>
+    <string name="opt_capture_hint">用于调试：保存至应用文件夹</string>
+    <string name="opt_cheats">作弊</string>
+    <string name="opt_cheats_hint">道具、心之容器、无限生命…作用于当前存档</string>
+    <string name="opt_context_buttons">情境按钮</string>
+    <string name="opt_context_buttons_hint">仅在可执行操作时显示 A、B、X、Y、R、ZR 并提示具体动作，同时隐藏游戏自带的按键提示</string>
+    <string name="opt_talk_hold">长按自动推进对话</string>
+    <string name="opt_talk_hold_hint">按住即可逐页自动推进对话，遇到选项时暂停：手柄按住 A，或触屏按住画面任意位置（需灵活模式并开启情境按钮）。关闭则每次按键推进一页</string>
+    <string name="opt_talk_hold_ff">长按对话时同步快进</string>
+    <string name="opt_talk_hold_ff_hint">长按推进对话时同时开启快进（最高 4×，取决于设备渲染速度）</string>
+    <string name="opt_controls">控制</string>
+    <string name="opt_controls_edit">编辑屏幕按键布局</string>
+    <string name="opt_controls_edit_hint">移动、缩放和隐藏各个按钮，调整透明度与样式（描边或填充）</string>
+    <string name="opt_controls_style">触屏操控</string>
+    <string name="opt_controls_style_hint">灵活模式：摇杆在拇指触碰处出现（左半屏移动，右半屏视角）</string>
+    <string name="opt_display_res">显示分辨率</string>
+    <string name="opt_display_res_hint">自动：按实际需要渲染再由屏幕放大，在高分屏上性能更好；全分辨率：始终按屏幕原生分辨率渲染</string>
+    <string name="opt_drc_display">GamePad 画面</string>
+    <string name="opt_drc_display_hint">检测到副屏：双屏设备的下屏，或通过投屏、HDMI 连接的电视。接电视时建议将电视设为游戏主画面，本设备显示 GamePad 画面。</string>
+    <string name="opt_drc_shape">GamePad 画面比例</string>
+    <string name="opt_drc_shape_hint">铺满屏幕：GamePad 画面适应屏幕比例，背景延伸至边缘</string>
+    <string name="opt_dyn_res">动态分辨率</string>
+    <string name="opt_dyn_res_hint">当 GPU 导致帧率低于目标值（游戏变慢）时自动降低渲染分辨率，负载减轻后再恢复至上方设定值。性能浮窗可查看当前倍率</string>
+    <string name="opt_export">导出存档</string>
+    <string name="opt_export_hint">将游戏存档和即时存档打包为一个备份文件</string>
+    <string name="opt_fg_choose_dll">选择 Lossless.dll</string>
+    <string name="opt_fg_flow">光流缩放</string>
+    <string name="opt_fg_flow_hint">运动估算分辨率：越低运行越快</string>
+    <string name="opt_fg_multiplier">补帧倍率</string>
+    <string name="opt_fg_multiplier_hint">每个游戏原始帧最终输出的帧数</string>
+    <string name="opt_fg_network">网络模式</string>
+    <string name="opt_fg_remove_confirm">确定要从应用中移除 Lossless.dll 吗？移除后帧生成将关闭，直到你重新选择文件。</string>
+    <string name="opt_fg_remove_dll">移除 Lossless.dll</string>
+    <string name="opt_fg_replace_dll">更换 Lossless.dll</string>
+    <string name="opt_fg_ui">UI 检测</string>
+    <string name="opt_fg_ui_hint">保持菜单与文字边缘清晰锐利</string>
+    <string name="opt_framegen">帧生成</string>
+    <string name="opt_game">游戏</string>
+    <string name="opt_gpu_driver">GPU 驱动</string>
+    <string name="opt_gpu_driver_hint">使用系统自带驱动或已安装的驱动包</string>
+    <string name="opt_graphics">画面</string>
+    <string name="opt_hearts_combat">仅战斗时显示心格</string>
+    <string name="opt_hearts_combat_hint">收剑时隐藏心格，拔剑、受伤或回复时淡入显示；使用魔力时魔力条会自动显示</string>
+    <string name="opt_import">导入存档</string>
+    <string name="opt_import_hint">从备份文件恢复存档；导入游戏存档后将重启游戏</string>
+    <string name="opt_interp">帧率</string>
+    <string name="opt_interp_hint">帧插值：基于游戏 30 fps 生成过渡帧，需较强 CPU，来不及渲染的过渡帧会被跳过以保持正常速度。60 fps（帧生成）：由 GPU 根据上一帧生成补帧，CPU 占用低</string>
+    <string name="opt_invert_camera_y">反转视角上下方向</string>
+    <string name="opt_invert_camera_y_hint">反转右摇杆（及滑动）的上下方向。第一人称和瞄准时游戏原本就是上推下看：若希望所有视角都上推下看，请选择「仅普通视角」。指挥风之杖时永远不反转</string>
+    <string name="opt_item_ring">道具轮盘</string>
+    <string name="opt_item_ring_hint">按住 X、Y 或 R（触屏或手柄）即可呼出轮盘选择道具；短按仍按原方式使用</string>
+    <string name="opt_item_ring_pace">打开轮盘时的游戏节奏</string>
+    <string name="opt_ring_baton_button">同时保留风之杖按钮</string>
+    <string name="opt_ring_baton_button_hint">开启道具轮盘时仍保留独立的风之杖按钮（需灵活模式并开启情境按钮）</string>
+    <string name="opt_ring_boat_buttons">同时保留大炮与打捞臂按钮</string>
+    <string name="opt_ring_boat_buttons_hint">开启道具轮盘时，航行中仍保留独立的大炮与打捞臂按钮</string>
+    <string name="opt_language">游戏语言</string>
+    <string name="opt_language_hint">你所持游戏版本内置的语言；重启后生效</string>
+    <string name="opt_menu_language">菜单语言</string>
+    <string name="opt_menu_language_hint">本应用的菜单、提示与对话框语言；重启后生效</string>
+    <string name="opt_last_slot">上次游玩</string>
+    <string name="opt_layout">屏幕布局</string>
+    <string name="opt_leave_state">离开应用时自动即时存档</string>
+    <string name="opt_leave_state_hint">防止 Android 在后台关闭游戏时丢失当前进度</string>
+    <string name="opt_menu_overlay">游戏内显示菜单按钮</string>
+    <string name="opt_menu_overlay_hint">关闭：本选项菜单将并入 + 键菜单中，位于道具页左侧箭头后。开启：屏幕上方显示 ≡ 按钮，点击直接打开</string>
+    <string name="opt_minigame_touch">触屏游玩小游戏</string>
+    <string name="opt_minigame_touch_hint">直接点击游戏画面操作：轰隆海战棋盘、拼图块、信件分拣格、商店商品、对话选项；拖动瞄准大炮、竞拍、旋转手办与指挥风之杖。关闭则与原版一样仅用摇杆和按键</string>
+    <string name="opt_conduct_pads">指挥风之杖使用音符面板</string>
+    <string name="opt_conduct_pads_hint">指挥时显示两个面板：五个音符方向键与三种拍号。关闭则以左右半屏触控模拟双摇杆</string>
+    <string name="opt_mod_camera_speed">直接视角灵敏度</string>
+    <string name="opt_mod_climb">攀爬任意墙壁</string>
+    <string name="opt_mod_climb_fast">加快攀爬速度</string>
+    <string name="opt_mod_climb_fast_hint">加快爬梯、爬藤蔓以及抓墙缘横移的速度</string>
+    <string name="opt_mod_climb_hint">带精力条限制；按 B 或 A 松手</string>
+    <string name="opt_mod_leaf_lift">德库树叶：挥动上升</string>
+    <string name="opt_mod_leaf_lift_hint">滑翔时每次挥动树叶（再次按对应键）都会让林克略微上升</string>
+    <string name="opt_mod_leaf_lift_height">单次挥动上升高度</string>
+    <string name="opt_mod_leaf_lift_height_hint">每次挥动树叶的升空高度；100% 约等于林克身高</string>
+    <string name="opt_mod_direct_camera">右摇杆直接控制视角</string>
+    <string name="opt_mod_direct_camera_hint">无缓动延迟：视角立即响应摇杆输入</string>
+    <string name="opt_cam_stick_pitch">右摇杆上下方向功能</string>
+    <string name="opt_cam_stick_pitch_hint">缩放：与原版一致，拉近拉远并微调高度。俯仰：保持距离不变，上下转动视角</string>
+    <string-array name="cam_stick_pitch_modes">
+        <item>缩放（原版）</item>
+        <item>上下俯仰</item>
+    </string-array>
+    <string name="opt_aim_left_stick">第一人称瞄准摇杆</string>
+    <string name="opt_aim_left_stick_hint">第一人称使用弓箭、钩索、回旋镖、望远镜和写生盒时的瞄准摇杆。左摇杆：同 GameCube 原版，右摇杆负责移动与缩放</string>
+    <string-array name="aim_stick_modes">
+        <item>右摇杆（HD 版）</item>
+        <item>左摇杆（经典）</item>
+    </string-array>
+    <string name="opt_slow_walk">慢走（按住）</string>
+    <string name="opt_slow_walk_hint">按住对应手柄按键可让林克慢步前行，方便通过狭窄通道</string>
+    <string name="opt_slow_walk_share">慢走速度</string>
+    <string name="opt_slow_walk_share_hint">按住慢走键时左摇杆的最大推动比例</string>
+    <string name="opt_mod_fast_scenes">加快场景切换</string>
+    <string name="opt_mod_ff_cutscenes">快进过场动画</string>
+    <string name="opt_mod_ff_dialogues">快进对话</string>
+    <string name="opt_skip_title">跳过标题画面</string>
+    <string name="opt_skip_title_hint">徽标结束后直接进入存档选择界面。在该界面按 B 仍可返回标题画面。下次启动时生效</string>
+    <string name="opt_mod_instant_text">文字瞬间显示</string>
+    <string name="opt_mod_instant_text_hint">对话框一次性显示全部文字，不再逐字打出；按 B 也可跳过，且关闭对话框时无需等待箭头提示</string>
+    <string name="opt_mod_text_pauses">移除文字停顿</string>
+    <string name="opt_mod_text_pauses_hint">同时跳过部分对话中预设的短暂文字停顿</string>
+    <string name="opt_hit_stops">命中顿帧</string>
+    <string name="opt_hit_stops_hint">按类型开关攻击命中时的短暂画面定格；关闭后游戏将直接流畅继续</string>
+    <string name="opt_hit_stop_hit">普通命中</string>
+    <string name="opt_hit_stop_hit_hint">攻击命中普通敌人（1–2 帧）</string>
+    <string name="opt_hit_stop_strong">重击命中</string>
+    <string name="opt_hit_stop_strong_hint">击倒敌人、打落黑暗骑士盔甲或骷髅战士头颅（4–6 帧）</string>
+    <string name="opt_hit_stop_defeat">击败敌人</string>
+    <string name="opt_hit_stop_defeat_hint">击败敌人的最后一击（6 帧）</string>
+    <string name="opt_hit_stop_boss">头目战</string>
+    <string name="opt_hit_stop_boss_hint">命中头目及其专属顿帧（最多 8 帧）</string>
+    <string name="opt_hit_stop_sign">路牌</string>
+    <string name="opt_hit_stop_sign_hint">劈砍路牌（1 帧）</string>
+    <string name="opt_mod_picto_pages">相册分页扩展</string>
+    <string name="opt_mod_picto_pages_hint">写生盒相册支持无限页数（每页 12 张照片）：存满后新照片会自动开启新的一页。在相册中点击顶部栏（或按 ZL / L）即可翻页。游戏存档保留当前页，其余页保存在同目录中</string>
+    <string name="picto_page">第 %1$d / %2$d 页</string>
+    <string name="opt_picto_subject">显示照片拍摄对象</string>
+    <string name="opt_picto_subject_hint">在写生盒相册中以画廊手办名称标出所拍对象。带金星（★）的照片符合制作手办的标准，否则会提示欠缺的条件</string>
+    <string name="picto_mono">黑白照片</string>
+    <string name="picto_turned_away">未面向镜头</string>
+    <string name="picto_hidden">部分被遮挡</string>
+    <string name="opt_postbox">通过邮筒寄送照片</string>
+    <string name="opt_postbox_hint">对邮筒出示写生盒并选择一张照片，即可寄给卡洛夫制作任天堂画廊手办。次日自动送达画廊，无需亲自前往</string>
+    <string name="opt_postbox_same_day">当日送达</string>
+    <string name="opt_postbox_same_day_hint">寄出的照片会立刻制成手办并陈列于任天堂画廊</string>
+    <string name="postbox_mailed">已寄给卡洛夫：%1$s。手办将于明日陈列在任天堂画廊。</string>
+    <string name="postbox_delivered">%1$s 的手办现已陈列在任天堂画廊。</string>
+    <string name="postbox_no_carlov">请先前往任天堂画廊拜访卡洛夫。</string>
+    <string name="postbox_mono">卡洛夫需要彩色照片。</string>
+    <string name="postbox_no_subject">这张照片里没有可以制成手办的对象。</string>
+    <string name="postbox_made">%1$s 的手办已经陈列在画廊中了。</string>
+    <string name="postbox_queued">%1$s 的手办已在制作队列中。</string>
+    <string name="postbox_face">%1$s：面部拍得不够清楚。</string>
+    <string name="postbox_body">%1$s：画面未能拍全。</string>
+    <string name="postbox_full">卡洛夫手头已经有 12 个待制作的手办了。</string>
+    <string name="postbox_ask">要寄一张照片给任天堂画廊的卡洛夫吗？他会帮你制成手办。</string>
+    <string name="postbox_ask_yes">好的，选择照片</string>
+    <string name="postbox_ask_no">算了</string>
+    <string name="opt_link_clothes">林克的服装</string>
+    <string name="opt_link_clothes_hint">随时切换勇者服或便服（龙虾衫），切换时会伴随一团烟雾特效。「跟随剧情」则由游戏自动决定</string>
+    <string name="opt_music_volume">音乐音量</string>
+    <string name="opt_music_volume_hint">调节游戏背景音乐音量，从静音到双倍音量</string>
+    <string name="opt_effects_volume">音效音量</string>
+    <string name="opt_effects_volume_hint">音乐以外的全部声音：脚步、挥剑、语音、海浪与风声</string>
+    <string name="opt_volume_off">关</string>
+    <string name="opt_gamepad_sounds">GamePad 音效</string>
+    <string name="opt_gamepad_sounds_hint">Wii U 原版仅在 GamePad 扬声器播放的声音：菜单、切换道具、存档以及本选项菜单的音效</string>
+    <string name="opt_l_drc_pages">按 L 切换 GamePad 页面</string>
+    <string name="opt_l_drc_pages_hint">游玩时按 L 键在道具与地图间切换 GamePad 画面，与 Wii U 一致（适合副屏显示 GamePad）；关闭则游玩时不触发</string>
+    <string name="opt_pad_zl_every">按住 ZL 自动锁定所有敌人</string>
+    <string name="opt_pad_zl_every_hint">按住 ZL 时自动锁定进入范围的敌人，并优先切换至更近的敌人（触屏 ZL 的对应项为「击败目标后 ZL 行为：所有敌人」）</string>
+    <string name="clothes_story">跟随剧情</string>
+    <string name="clothes_hero">勇者服</string>
+    <string name="clothes_casual">便服</string>
+    <string name="opt_mod_song_replay">重播指挥乐曲</string>
+    <string name="opt_mod_song_replay_hint">与 GameCube 原版一致：指挥完乐曲后，林克会完整重奏一遍再触发效果（Wii U 版会直接触发效果）</string>
+    <string name="opt_mod_ff_hint">按住 ZR（R2）时加速（最高 4×，取决于设备渲染速度）；对话框仍会等待按键确认</string>
+    <string name="opt_mod_first_person">鼠标滚轮切换第一人称</string>
+    <string name="opt_mod_jump">随时跳跃</string>
+    <string name="opt_mod_jump_double">二段跳</string>
+    <string name="opt_mod_jump_double_hint">在空中可再次按下跳跃键</string>
+    <string name="opt_mod_jump_hint">站立或奔跑时按跳跃键即可起跳，与跨出崖边跳跃一致</string>
+    <string name="opt_mod_jump_noauto">关闭自动崖边跳跃</string>
+    <string name="opt_mod_jump_noauto_hint">跑出边缘时林克会直接下落而不会自动起跳，改由跳跃键手动控制</string>
+    <string name="opt_mod_quick_doors">快速开门</string>
+    <string name="opt_mod_walk_doors">直接穿门</string>
+    <string name="opt_mod_walk_doors_hint">迷宫与房屋的门打开后可直接步行穿过并在身后自动关闭，跳过开门过场</string>
+    <string name="opt_mod_walk_doors_open">开门方式</string>
+    <string name="opt_mod_walk_doors_open_hint">林克靠近时自动打开，或在出现「打开」提示时按 A 打开（随后自行穿过）</string>
+    <string name="opt_mod_walk_doors_near">靠近时自动打开</string>
+    <string name="opt_mod_seamless_houses">无缝进出房屋</string>
+    <string name="opt_mod_seamless_houses_hint">林克靠近岛上房门时预加载室内场景，无需黑屏读取即可直接进出（目前支持普罗洛岛）</string>
+    <string name="opt_mod_walk_doors_a">按 A 打开</string>
+    <string name="opt_mod_run">加快奔跑</string>
+    <string name="opt_mod_run_always">始终</string>
+    <string name="opt_mod_run_hint">提高林克奔跑时的移动速度；跳跃与翻滚保持不变</string>
+    <string name="opt_mod_run_l3">L3</string>
+    <string name="opt_mod_run_l3_hold">按住</string>
+    <string name="opt_mod_run_l3_switch">点按切换开 / 关</string>
+    <string name="opt_mod_run_off">关</string>
+    <string name="opt_mod_run_when">触发方式</string>
+    <string name="opt_mod_run_with_l3">通过 L3 触发</string>
+    <string name="opt_mod_sidle">加快贴墙横移</string>
+    <string name="opt_mod_sidle_hint">林克背靠墙壁横移时生效</string>
+    <string name="opt_mod_speed_hint">4× 速度</string>
+    <string name="opt_mod_swim">加快游泳</string>
+    <string name="opt_mod_swim_hint">林克游泳时以相同倍率加速</string>
+    <string name="opt_mods">模组</string>
+    <string name="opt_motion">体感控制</string>
+    <string name="opt_motion_hint">倾斜本设备或带体感传感器的手柄进行瞄准</string>
+    <string name="opt_motion_hint_missing">倾斜本设备瞄准：%1$s 的体感传感器数据无法传递给应用（原因见：手柄 &gt; 手柄详情）</string>
+    <string name="opt_off">关</string>
+    <string name="opt_on">开</string>
+    <string name="opt_page_touch">触屏</string>
+    <string name="opt_page_touch_hint">尺寸、摇杆、道具键、图标、菜单按钮</string>
+    <string name="opt_page_ring_hint">通过轮盘选择道具；道具键名称</string>
+    <string name="opt_page_camera">视角</string>
+    <string name="opt_page_camera_hint">上下反转、直接视角、移动方向、滑动视角</string>
+    <string name="opt_page_minigames">小游戏与提示</string>
+    <string name="opt_page_minigames_hint">触屏游玩小游戏与指挥风之杖、触控提示</string>
+    <string name="opt_page_hud">界面（HUD）</string>
+    <string name="opt_page_hud_hint">心格、卢比、小地图、写生盒取景框</string>
+    <string name="opt_page_controller">手柄</string>
+    <string name="opt_page_controller_hint">配置引导、按键映射、手柄详情</string>
+    <string name="cd_title">手柄详情</string>
+    <string name="cd_hint">名称、ID、电量、震动、体感传感器、指示灯、按键、摇杆轴</string>
+    <string name="cd_sec_general">手柄信息</string>
+    <string name="cd_sec_app">本应用状态</string>
+    <string name="cd_sec_battery">电量</string>
+    <string name="cd_sec_rumble">震动</string>
+    <string name="cd_sec_motion">体感传感器</string>
+    <string name="cd_sec_lights">指示灯</string>
+    <string name="cd_sec_buttons">按键</string>
+    <string name="cd_sec_axes">摇杆与扳机（轴）</string>
+    <string name="cd_name">名称</string>
+    <string name="cd_vendor">厂商 ID</string>
+    <string name="cd_product">产品 ID</string>
+    <string name="cd_device_id">设备 ID</string>
+    <string name="cd_player">玩家编号</string>
+    <string name="cd_descriptor">设备描述符</string>
+    <string name="cd_connection">连接方式</string>
+    <string name="cd_external">外接</string>
+    <string name="cd_builtin">内置</string>
+    <string name="cd_enabled">已启用</string>
+    <string name="cd_mic">麦克风</string>
+    <string name="cd_keyboard">键盘</string>
+    <string name="cd_kb_alpha">字母键盘</string>
+    <string name="cd_kb_buttons">仅按键</string>
+    <string name="cd_sources">输入源</string>
+    <string name="cd_face">右侧功能键</string>
+    <string name="cd_face_sony">PlayStation 符号</string>
+    <string name="cd_face_nintendo">任天堂字母（按位置识别）</string>
+    <string name="cd_face_xbox">Xbox 字母</string>
+    <string name="cd_in_use">当前使用中</string>
+    <string name="cd_set_up">已配置</string>
+    <string name="cd_motion_from">体感瞄准来源</string>
+    <string name="cd_rumble_on">震动输出设备</string>
+    <string name="cd_this_controller">当前手柄</string>
+    <string name="cd_this_device">本设备</string>
+    <string name="opt_src_auto">自动</string>
+    <string name="opt_src_device">本设备</string>
+    <string name="opt_src_controller">手柄</string>
+    <string name="opt_src_both">同时使用</string>
+    <string name="opt_motion_from_hint">自动：使用手柄时调用手柄体感（若支持），触屏游玩时调用本设备传感器</string>
+    <string name="opt_rumble_on_hint">自动：使用手柄时由手柄震动（若支持），触屏游玩时由本设备震动</string>
+    <string name="cd_both">当前手柄与本设备</string>
+    <string name="cd_battery">电量</string>
+    <string name="cd_charge">剩余电量</string>
+    <string name="cd_status">状态</string>
+    <string name="cd_bat_charging">充电中</string>
+    <string name="cd_bat_discharging">放电中</string>
+    <string name="cd_bat_not_charging">未充电</string>
+    <string name="cd_bat_full">已充满</string>
+    <string name="cd_motors">马达</string>
+    <string name="cd_motor">马达 %1$d</string>
+    <string name="cd_amplitude">震动强度调节</string>
+    <string name="cd_on_off_only">仅支持开 / 关</string>
+    <string name="cd_resonance">谐振频率 %1$s Hz</string>
+    <string name="cd_effects">支持效果：%1$s</string>
+    <string name="cd_sensors">传感器</string>
+    <string name="cd_gyro">陀螺仪</string>
+    <string name="cd_accel">加速度计</string>
+    <string name="cd_range">量程 ±%1$s，分辨率 %2$s</string>
+    <string name="cd_rate">最高 %1$s Hz</string>
+    <string name="cd_lights">指示灯</string>
+    <string name="cd_light">指示灯</string>
+    <string name="cd_light_mic">麦克风指示灯</string>
+    <string name="cd_light_input">输入指示灯</string>
+    <string name="cd_light_player">玩家指示灯</string>
+    <string name="cd_light_keyboard">键盘背光</string>
+    <string name="cd_light_colour">颜色</string>
+    <string name="cd_light_brightness">亮度</string>
+    <string name="cd_button_count">%1$d 个按键</string>
+    <string name="cd_axes">摇杆轴</string>
+    <string name="cd_axis_left">左摇杆</string>
+    <string name="cd_axis_right">右摇杆</string>
+    <string name="cd_axis_dpad">十字键</string>
+    <string name="cd_axis_lt">左扳机</string>
+    <string name="cd_axis_rt">右扳机</string>
+    <string name="cd_resolution">分辨率 %1$s</string>
+    <string name="cd_yes">是</string>
+    <string name="cd_no">否</string>
+    <string name="cd_none">无</string>
+    <string name="cd_none_reported">未报告</string>
+    <string name="cd_why_motion">为何没有体感：仅当设备的 Linux 内核包含该手柄的专用驱动（此处为 %1$s）时，Android 才会将手柄体感传感器开放给应用。当前设备内核（%2$s）未包含此驱动，手柄仅作为普通 HID 手柄工作：按键和摇杆正常，但 Android 不会生成体感传感器设备（无「Motion Sensors」输入设备）。应用无法绕过此限制：蓝牙原始数据由系统独占。等待系统更新或刷入含该驱动的内核（第三方 ROM 可咨询作者）即可启用；在此之前体感将使用本设备的传感器。</string>
+    <string name="cd_why_rumble">为何没有震动：仅当设备的 Linux 内核包含该手柄的专用驱动（此处为 %1$s）时，Android 才会将手柄震动马达开放给应用。当前设备内核（%2$s）未包含此驱动，手柄仅作为普通 HID 手柄工作：按键和摇杆正常，但 Android 无法获取力反馈震动。应用无法绕过此限制：蓝牙手柄数据由系统独占。等待系统更新或刷入含该驱动的内核（第三方 ROM 可咨询作者）即可启用；在此之前将由本设备震动。</string>
+    <string name="cd_why_motion_android">为何没有体感：Android 从 Android 12 起才向应用开放手柄体感传感器，而本设备运行的是 Android %1$s。体感控制将使用本设备的传感器。</string>
+    <string name="cd_unknown">未知</string>
+    <string name="opt_page_res">分辨率与缩放</string>
+    <string name="opt_page_res_hint">动态分辨率、画面缩放、显示分辨率</string>
+    <string name="opt_page_quality">画质</string>
+    <string name="opt_page_quality_hint">环境光遮蔽、纹理过滤</string>
+    <string name="opt_page_screen">屏幕</string>
+    <string name="opt_page_screen_hint">宽屏、视野、画面比例、电视与 GamePad 画面</string>
+    <string name="opt_page_advanced">高级</string>
+    <string name="opt_page_advanced_hint">GPU 驱动、VSync、录制线程、着色器缓存</string>
+    <string name="opt_page_songs">乐曲</string>
+    <string name="opt_page_songs_hint">重播、麦克风哼唱、快捷演奏按钮</string>
+    <string name="opt_progress">游戏进度</string>
+    <string name="opt_progress_hint">以清单形式查看当前存档已收集与尚未收集的内容</string>
+    <string name="progress_on_screen">屏幕显示完成度</string>
+    <string name="progress_on_screen_hint">游玩时显示在画面顶部，轻点即可打开进度清单</string>
+    <string name="progress_show">显示</string>
+    <string name="progress_no_game">请先读取存档：清单仅显示当前游玩的存档。</string>
+    <string name="progress_about">全部 %1$d 项权重相同。不计入项：汀格尔雕像、旋风斩、邮差袋交易以及最终战（游戏在最终战后不会存档）。</string>
+    <string name="progress_part_done">已全部收集。</string>
+    <string name="progress_part_dungeons">迷宫</string>
+    <string name="progress_part_hearts">心之容器</string>
+    <string name="progress_part_items">道具</string>
+    <string name="progress_part_equipment">装备</string>
+    <string name="progress_part_upgrades">强化升级</string>
+    <string name="progress_part_songs">乐曲</string>
+    <string name="progress_part_quest">神珠与三角力量</string>
+    <string name="progress_part_charts">藏宝图</string>
+    <string name="progress_part_sea">海图</string>
+    <string name="progress_part_figurines">任天堂画廊</string>
+    <string name="progress_fire_ice">火之箭与冰之箭</string>
+    <string name="progress_light">光之箭</string>
+    <string name="progress_master_half">大师之剑（半觉醒）</string>
+    <string name="progress_master_full">大师之剑（完全觉醒）</string>
+    <string name="progress_pirate">海盗护符</string>
+    <string name="progress_salvaged">已打捞宝藏</string>
+    <string name="progress_magic">双倍魔力</string>
+    <string name="progress_deluxe">彩色写生盒</string>
+    <string name="progress_square">海域 %1$d</string>
+    <string name="progress_figurine">手办 %1$d</string>
+    <string name="pmap_title">地图</string>
+    <string name="pmap_hint">在海图上查看各项物品的获取位置，亦可查看尚未收集的内容</string>
+    <string name="pmap_show">标记</string>
+    <string name="pmap_kind">类别</string>
+    <string name="pmap_about">轻点海域方格可列出其中全部物品。标记指示物品所在位置；方格上的数字统计该海域的物品总数（含洞穴、船只与迷宫内部）。在未修改的原版游戏中每件物品都有固定位置，因此存档已拥有的物品会显示为已在该处找到。</string>
+    <string name="pmap_boss">头目 · %1$s</string>
+    <string name="pmap_inside">内部</string>
+    <string name="pmap_src_chest">宝箱</string>
+    <string name="pmap_src_sub">潜水艇</string>
+    <string name="pmap_src_sunken">海底宝藏</string>
+    <string name="pmap_src_octo">巨型章鱼</string>
+    <string name="pmap_src_gunboat">炮艇</string>
+    <string name="pmap_src_ground">地面</string>
+    <string name="pmap_src_reward">奖励</string>
+    <string name="pmap_src_auction">拍卖</string>
+    <string name="pmap_src_minigame">小游戏</string>
+    <string name="pmap_src_letter">信件</string>
+    <string name="pmap_src_shop">商店</string>
+    <string name="pmap_src_boss">头目</string>
+    <string name="pmap_src_fishman">鱼人</string>
+    <string name="pmap_src_fairy">大妖精</string>
+    <string name="pmap_src_unknown">位置未知</string>
+    <string name="pmap_dungeon_map">迷宫地图</string>
+    <string name="pmap_sea">海图</string>
+    <string name="pmap_floor">楼层</string>
+    <string name="pmap_elsewhere">无固定位置</string>
+    <string name="pmap_elsewhere_hint">会移动的目标（如幽灵船）或位置未知的物品。游玩中找到时会记录林克当时所在的岛屿。</string>
+    <string name="pmap_found_on">发现于 %1$s</string>
+    <string name="pmap_maybe">已找到，但不确定具体位置</string>
+    <string name="pmap_none">此筛选条件下没有内容。</string>
+    <string name="pmap_game_map">显示在游戏地图上</string>
+    <string name="pmap_game_map_hint">在游戏自带的海图（按 + 打开的 GamePad 画面）及单格放大视图上显示标记</string>
+    <string name="pmap_mini_map_hint">在游玩时的小地图上显示相同标记（也可在「控制 &gt; 界面（HUD）」中设置）</string>
+<!-- 成就 (Achievements.java) -->
+    <string name="opt_achievements">成就</string>
+    <string name="opt_achievements_hint">在游戏内达成的目标，获得后永久保留</string>
+    <string name="ach_total">已获得 %1$d / %2$d · %3$d / %4$d 点</string>
+    <string name="ach_popups">屏幕弹窗提示</string>
+    <string name="ach_popups_hint">获得成就时，在游戏画面顶部显示数秒</string>
+    <string name="ach_link">林克举起成就</string>
+    <string name="ach_link_hint">弹窗中林克会转身将成就高高举起，就像发现宝物时一样</string>
+    <string name="ach_sound">提示音效</string>
+    <string name="ach_sound_hint">弹窗出现时播放游戏中获得重要道具的经典音效</string>
+    <string name="ach_sound_volume">提示音效音量</string>
+    <string name="opt_ach_settings">成就设置</string>
+    <string name="opt_ach_settings_hint">弹窗、林克动画、存档、重置</string>
+    <string name="ach_each_file">每个存档单独弹窗</string>
+    <string name="ach_each_file_hint">开：每个存档各自解锁成就并再次弹窗提示。关：仅在所有存档均未获得过的成就解锁时弹窗</string>
+    <string name="ach_with_cheats">作弊时仍可获得成就</string>
+    <string name="ach_with_cheats_hint">开：开启作弊或剧情预设不再暂停成就解锁</string>
+    <string name="ach_files_about">除所有存档共享的总列表外，每个存档（按槽位编号与名称区分）都会保留各自的成就记录。在该槽位开始新存档时，该存档的列表会重新开始记录。</string>
+    <string name="ach_scope">存档范围</string>
+    <string name="ach_scope_all">所有存档</string>
+    <string name="ach_scope_file">当前存档</string>
+    <string name="ach_file">%1$s · 存档 %2$d</string>
+    <string name="ach_file_no">存档 %1$d</string>
+    <string name="ach_no_file">当前未载入存档：请先读取存档以查看该存档的成就。</string>
+    <string name="ach_about">所有存档：任意存档获得后均会保留，即使删除存档也不会丢失。当前存档：仅记录该存档自身已获得的成就。读取存档时会自动结算已达成的目标。开启作弊时无法获得成就；使用一次性作弊或剧情预设后，需重启应用才能恢复解锁。</string>
+    <plurals name="ach_paused_on">
+        <item quantity="one">当前已暂停，因开启了以下作弊：%1$s</item>
+        <item quantity="other">当前已暂停，因开启了以下作弊：%1$s</item>
+    </plurals>
+    <string name="ach_paused_used">本次运行中已使用：%1$s，需重启应用后恢复解锁</string>
+    <string name="ach_paused_title">成就已暂停</string>
+    <string name="ach_paused_many">当前已暂停：%1$d 项作弊</string>
+    <string name="ach_paused_many_hint">点击查看详情</string>
+    <string name="ach_paused_on_list">当前已开启：</string>
+    <string name="ach_paused_used_list">本次运行中已使用（重启应用前暂停）：</string>
+    <string name="ach_earned_on">获得于 %1$s</string>
+    <string name="ach_points">%1$d 点</string>
+    <string name="ach_popup">已获得成就</string>
+    <string name="ach_popup_many">已获得 %1$d 项成就</string>
+    <string name="ach_reset">重置成就</string>
+    <string name="ach_reset_hint">清空所有存档的全部成就记录；当前游玩存档中已达成的目标将立即重新获得</string>
+    <string name="ach_reset_ask">确定要重置所有成就吗？</string>
+    <string name="ach_group_story">主线剧情</string>
+    <string name="ach_group_items">道具与升级</string>
+    <string name="ach_group_songs">曲目</string>
+    <string name="ach_group_quests">支线任务</string>
+    <string name="ach_group_collect">收集</string>
+    <string name="ach_group_gallery">任天堂画廊</string>
+    <string name="ach_get">获得%1$s。</string>
+    <string name="ach_learn">学会%1$s。</string>
+    <string name="ach_d_chests">打开%1$s中的所有宝箱。</string>
+    <string name="ach_t_set_sail">扬帆出海</string>
+    <string name="ach_d_set_sail">乘海盗船离开%1$s。</string>
+    <string name="ach_t_king_red_lions">会说话的小船</string>
+    <string name="ach_d_king_red_lions">遇见赤狮之王。</string>
+    <string name="ach_t_pearl_din">利特族的馈赠</string>
+    <string name="ach_t_pearl_farore">森林的馈赠</string>
+    <string name="ach_t_pearl_nayru">大海的馈赠</string>
+    <string name="ach_t_tower_rises">高塔升起</string>
+    <string name="ach_d_tower_rises">令%1$s从海中升起。</string>
+    <string name="ach_t_bell">钟声敲响</string>
+    <string name="ach_d_bell">敲响%1$s顶部的钟。</string>
+    <string name="ach_t_master_sword">退魔之剑</string>
+    <string name="ach_t_tetra">海盗公主</string>
+    <string name="ach_d_tetra">得知泰特拉的真实身份。</string>
+    <string name="ach_t_sword_half">半醒之刃</string>
+    <string name="ach_d_sword_half">恢复大师之剑一半的力量。</string>
+    <string name="ach_t_sword_full">完全觉醒</string>
+    <string name="ach_d_sword_full">恢复大师之剑的全部力量。</string>
+    <string name="ach_t_triforce">重聚的勇气</string>
+    <string name="ach_d_triforce">集齐全部 8 块三角力量碎片。</string>
+    <string name="ach_t_the_end">全新的大陆</string>
+    <string name="ach_d_the_end">通关游戏并保存通关存档。</string>
+    <string name="ach_t_hero_mode">寸心难求</string>
+    <string name="ach_d_hero_mode">以英雄模式游玩存档。</string>
+    <string name="ach_t_the_end_hero">传说中的勇者</string>
+    <string name="ach_d_the_end_hero">在英雄模式下通关游戏并保存通关存档。</string>
+    <string name="ach_t_bait_bag">备好诱饵</string>
+    <string name="ach_t_wind_waker">风之指挥家</string>
+    <string name="ach_t_bottle">装进瓶里</string>
+    <string name="ach_t_grappling_hook">荡跃时光</string>
+    <string name="ach_t_deku_leaf">随风而行</string>
+    <string name="ach_t_boomerang">去而复返</string>
+    <string name="ach_t_bombs">爆裂开端</string>
+    <string name="ach_t_tingle_bottle">漂流瓶传信</string>
+    <string name="ach_t_bow">拉满弓弦</string>
+    <string name="ach_t_skull_hammer">重锤出击</string>
+    <string name="ach_t_fire_ice">冰火交融</string>
+    <string name="ach_t_iron_boots">步履沉重</string>
+    <string name="ach_t_power_bracelets">力大无穷</string>
+    <string name="ach_t_mirror_shield">镜面反射</string>
+    <string name="ach_t_hookshot">一钩即达</string>
+    <string name="ach_t_light_arrows">光之矢</string>
+    <string name="ach_t_magic_armor">坚不可摧</string>
+    <string name="ach_t_heros_charm">勇者之面</string>
+    <string name="ach_t_deluxe_picto">全彩世界</string>
+    <string name="ach_t_swift_sail">全速前进</string>
+    <string name="ach_t_bottles">空瓶收藏家</string>
+    <string name="ach_d_bottles">拥有全部 4 个空瓶。</string>
+    <string name="ach_t_magic">双倍魔力</string>
+    <string name="ach_d_magic">将魔力槽上限翻倍。</string>
+    <string name="ach_t_hearts">满心充盈</string>
+    <string name="ach_d_hearts">拥有 20 颗心之容器。</string>
+    <string name="ach_t_wallet_1000">零花钱</string>
+    <string name="ach_t_wallet_5000">腰缠万贯</string>
+    <string name="ach_t_bombs_60">更多炸弹</string>
+    <string name="ach_t_bombs_99">炸弹管够</string>
+    <string name="ach_t_arrows_60">更多箭矢</string>
+    <string name="ach_t_arrows_99">箭雨倾盆</string>
+    <string name="ach_t_song_requiem">风向转变</string>
+    <string name="ach_t_song_ballad">乘风疾行</string>
+    <string name="ach_t_song_command">发号施令</string>
+    <string name="ach_t_song_earth">大地之歌</string>
+    <string name="ach_t_song_wind">风神之歌</string>
+    <string name="ach_t_song_passing">昼夜交替</string>
+    <string name="ach_t_grandma_chest">奶奶的秘密</string>
+    <string name="ach_d_grandma_chest">打开藏在奶奶家中的宝箱。</string>
+    <string name="ach_t_grandma_soup">精神好多了</string>
+    <string name="ach_d_grandma_soup">用妖精让奶奶振作起来并获得她的特制汤。</string>
+    <string name="ach_t_black_pig">寻宝黑猪</string>
+    <string name="ach_d_black_pig">在%1$s让黑猪挖出宝藏。</string>
+    <string name="ach_t_orca_500">剑术修炼</string>
+    <string name="ach_d_orca_500">在虎鲸大叔的训练中连续命中 500 次。</string>
+    <string name="ach_t_orca_1000">千击之境</string>
+    <string name="ach_d_orca_1000">在虎鲸大叔的训练中连续命中 1,000 次。</string>
+    <string name="ach_t_hurricane_spin">旋风制胜</string>
+    <string name="ach_d_hurricane_spin">学会虎鲸大叔的终极剑技。</string>
+    <string name="ach_t_killer_bees">捉迷藏</string>
+    <string name="ach_d_killer_bees">在%1$s找到全部杀人蜂团成员。</string>
+    <string name="ach_t_joy_pendant">生日礼物</string>
+    <string name="ach_d_joy_pendant">送给玛丽老师一份生日礼物。</string>
+    <string name="ach_t_lenzo">摄影助手</string>
+    <string name="ach_d_lenzo">拍下伦佐要求的全部三张照片。</string>
+    <string name="ach_t_anton_linda">牵线红娘</string>
+    <string name="ach_d_anton_linda">撮合安东与琳达。</string>
+    <string name="ach_t_maggie_moe">鸿雁传情</string>
+    <string name="ach_d_maggie_moe">在玛吉与莫之间传递信件并收下玛吉的谢礼。</string>
+    <string name="ach_t_lighthouse">照亮航路</string>
+    <string name="ach_d_lighthouse">重新点亮%1$s的灯塔并领取奖励。</string>
+    <string name="ach_t_potions">药水大师</string>
+    <string name="ach_d_potions">协助班达姆医生调制出绿色药水与蓝色药水。</string>
+    <string name="ach_t_letter_sorting">分拣达人</string>
+    <string name="ach_d_letter_sorting">在%1$s帮拜托分拣 25 封信件。</string>
+    <string name="ach_t_golden_feathers">比翼双飞</string>
+    <string name="ach_d_golden_feathers">帮助利特族守卫赢得心上人的芳心并收到他的回信。</string>
+    <string name="ach_t_aryll_letter">家书抵万金</string>
+    <string name="ach_d_aryll_letter">阅读艾莉尔的来信。</string>
+    <string name="ach_t_flight_record">扶摇直上</string>
+    <string name="ach_d_flight_record">打破%1$s的飞行纪录。</string>
+    <string name="ach_t_squid_hunt">海战冠军</string>
+    <string name="ach_d_squid_hunt">在%1$s的打章鱼小游戏中赢得全部三项奖品。</string>
+    <string name="ach_t_beedle_silver">银卡会员</string>
+    <string name="ach_d_beedle_silver">获得特里商店船的银卡会员资格。</string>
+    <string name="ach_t_beedle_gold">金卡会员</string>
+    <string name="ach_d_beedle_gold">获得特里商店船的金卡会员资格。</string>
+    <string name="ach_t_trading">交易大师</string>
+    <string name="ach_d_trading">完成行商之间的全部交换并获得最终奖励。</string>
+    <string name="ach_t_puzzle_1">拼图初试</string>
+    <string name="ach_d_puzzle_1">在度假小屋（%1$s）完成 1 幅滑块拼图。</string>
+    <string name="ach_t_puzzle_8">拼图好手</string>
+    <string name="ach_d_puzzle_8">在度假小屋（%1$s）完成 8 幅滑块拼图。</string>
+    <string name="ach_t_puzzle_16">拼图大师</string>
+    <string name="ach_d_puzzle_16">在度假小屋（%1$s）完成全部 16 幅滑块拼图。</string>
+    <string name="ach_t_fire_mountain_fast">冰火竞速</string>
+    <string name="ach_d_fire_mountain_fast">冻结%1$s后在 1 分 15 秒内打开其中的宝箱。</string>
+    <string name="ach_t_ice_ring_fast">极速解冻</string>
+    <string name="ach_d_ice_ring_fast">融化%1$s后在 1 分 15 秒内打开其中的宝箱。</string>
+    <string name="ach_t_trees_fast">园艺能手</string>
+    <string name="ach_d_trees_fast">从浇灌第一棵起 20 分钟内浇灌全部 8 棵枯树。</string>
+    <string name="ach_t_platforms">哨塔掠夺者</string>
+    <string name="ach_d_platforms">打开海上瞭望平台上的所有宝箱。</string>
+    <string name="ach_t_unarmed_robbery">赤手空拳</string>
+    <string name="ach_d_unarmed_robbery">在拿回剑之前打开%1$s的全部 4 个宝箱。</string>
+    <string name="ach_t_labyrinth_30">赴汤蹈火</string>
+    <string name="ach_d_labyrinth_30">深入%1$s试炼洞窟地下 30 层取得宝藏。</string>
+    <string name="ach_t_special_charts">海图痴迷者</string>
+    <string name="ach_d_special_charts">收集全部 12 张特殊海图（汀空、幽灵船、章鱼、大妖精、心之碎片、秘密洞窟、光环、哨塔、特里、潜水艇以及不可思议海图）。</string>
+    <string name="ach_t_tingle_statues">雕像收藏家</string>
+    <string name="ach_d_tingle_statues">在五座迷宫中各找到一座汀空雕像。</string>
+    <string name="ach_t_chests_drc">炽热战利品</string>
+    <string name="ach_t_chests_fw">林间秘宝</string>
+    <string name="ach_t_chests_totg">神圣宝藏</string>
+    <string name="ach_t_chests_et">尘封宝藏</string>
+    <string name="ach_t_chests_wt">随风寻宝</string>
+    <string name="ach_t_submarines">潜艇猎手</string>
+    <string name="ach_d_submarines">打开全部 7 艘潜水艇中的宝箱。</string>
+    <string name="ach_t_big_octos">章鱼克星</string>
+    <string name="ach_d_big_octos">击败全部 6 只巨型章鱼。</string>
+    <string name="ach_t_charts_20">海图通</string>
+    <string name="ach_d_charts_20">收集 20 张海图。</string>
+    <string name="ach_t_charts_all">全图在握</string>
+    <string name="ach_d_charts_all">收集全部 49 张海图。</string>
+    <string name="ach_t_salvage_all">海底珍宝</string>
+    <string name="ach_d_salvage_all">打捞全部 49 张海图标注的宝藏。</string>
+    <string name="ach_t_sea_half">半壁海域</string>
+    <string name="ach_d_sea_half">绘出大海原海图的 25 个海域格子。</string>
+    <string name="ach_t_sea_all">海域全明</string>
+    <string name="ach_d_sea_all">绘出大海原海图的全部 49 个海域格子。</string>
+    <string name="ach_t_progress_100">百分百达成</string>
+    <string name="ach_d_progress_100">在游戏进度中达到 100 %。</string>
+    <string name="ach_t_gallery_open">艺术爱好者</string>
+    <string name="ach_d_gallery_open">开启通往任天堂画廊的道路。</string>
+    <string name="ach_t_figurine_first">第一座雕像</string>
+    <string name="ach_d_figurine_first">在任天堂画廊制作一座雕像。</string>
+    <string name="ach_t_room_outset">重返故乡</string>
+    <string name="ach_d_room">集齐%1$s画廊展厅的全部雕像。</string>
+    <string name="ach_t_room_windfall">繁华小镇</string>
+    <string name="ach_t_room_sea">海上众生</string>
+    <string name="ach_d_room_sea">集齐画廊中大海原展厅的全部雕像。</string>
+    <string name="ach_t_room_dragon">羽翼之友</string>
+    <string name="ach_t_room_forest">森林小叶</string>
+    <string name="ach_t_room_enemies">知己知彼</string>
+    <string name="ach_d_room_enemies">集齐画廊中敌人展厅的全部雕像。</string>
+    <string name="ach_t_room_fortress">要塞群像</string>
+    <string name="ach_t_figurines_all">画廊圆满</string>
+    <string name="ach_d_figurines_all">收集全部 134 座雕像。</string>
+    <!-- 成就结束 -->
+    <string name="opt_onscreen">屏幕虚拟按键</string>
+    <string name="opt_onscreen_hint">关：屏幕上不显示按键和摇杆，仅保留菜单按钮（适合纯手柄游玩）</string>
+    <string name="opt_onscreen_size">屏幕按键大小</string>
+    <string name="opt_packs">模组包</string>
+    <string name="opt_packs_hint">从 .zip、.rar 和 .7z 文件导入 Cemu 画面包和游戏文件模组</string>
+    <string name="orig_title">原版游戏</string>
+    <string name="orig_hint">一键关闭全部模组和作弊，还原 Wii U 原版体验。你的各项选择会被保留，再次点击即可一键恢复</string>
+    <string name="orig_value_off">与 Wii U 原版一致</string>
+    <string name="orig_value_on">已开启 %1$d 项</string>
+    <string name="orig_ask">将关闭本页签中的所有模组与作弊、“游戏”页签中对游戏机制的改动（门、过场、快进、即时文本、受击顿帧、照片页数、邮筒、林克服装），以及林克配色、掉落物、玩家模型与模组包。操作、镜头、画面和声音设置保持不变。\n\n你的选择会被保留，再次点击此项即可全部恢复。</string>
+    <string name="orig_ask_restore">当前已完全还原为 Wii U 原版状态。是否将你的模组恢复开启？</string>
+    <string name="orig_already">当前未开启任何项，游戏已处于 Wii U 原版状态。</string>
+    <string name="orig_turn_off">全部关闭</string>
+    <string name="orig_restore">全部恢复</string>
+    <string name="orig_done">已关闭全部模组：还原 Wii U 原版体验</string>
+    <string name="orig_restored">已恢复开启你的模组</string>
+    <string name="opt_pad_hint">手柄：长按 Select 或按 Home 打开/关闭菜单 · L / R 切换页签 · D-pad 移动和调整数值 · 右侧按键确认 · 下方按键返回</string>
+    <string name="opt_perf">性能浮窗</string>
+    <string name="opt_perf_hint">帧率、负载与温度</string>
+    <string name="opt_perf_move">移动浮窗位置</string>
+    <string name="opt_perf_move_hint">关闭菜单后用手指拖动浮窗，完成后点击别处即可</string>
+    <string name="opt_perf_reset">重置浮窗位置</string>
+    <string name="opt_picto_big">写生盒全屏取景</string>
+    <string name="opt_picto_big_hint">配合情景按键：写生盒取景框铺满屏幕，双指捏合缩放（望远镜亦适用）。关：使用游戏原版写生盒与望远镜界面</string>
+    <string name="opt_preset">画质预设</string>
+    <string name="opt_preset_hint">同时设定渲染分辨率、动态分辨率和帧率（开启插帧时为 30 fps 翻倍及更高分辨率）。手动修改其中任意一项会切换为“自定义”</string>
+    <string name="opt_quit">退出</string>
+    <string name="opt_record_thread">指令录制线程</string>
+    <string name="opt_record_thread_hint">使用第二个 CPU 线程准备 GPU 工作：大多数设备上更快，少数设备（如骁龙 855）上可能较慢</string>
+    <string name="opt_vsync">VSync</string>
+    <string name="opt_vsync_hint">每帧等待屏幕刷新。若画面在你的设备上严重卡顿或变成幻灯片，请开启此项；可能会略微增加输入延迟。关：仅在使用插帧时推荐</string>
+    <string name="st_touch_title">新版触屏操控</string>
+    <string name="st_touch_text">要试试新版触屏操控吗？\n\n摇杆会在拇指落点处出现（右半屏滑动即可转动镜头），按键仅在可执行操作时出现并显示动作名称，点击即可瞄准并使用道具，长按道具键可打开全部道具轮盘。小游戏也可直接触屏操作。\n\n之后随时可在“操控”中更改；选择“经典”可切换回固定式屏幕 GamePad。</string>
+    <string name="st_touch_yes">使用新版操控</string>
+    <string name="st_touch_no">保留经典操控</string>
+    <string name="st_jump_title">随地跳跃</string>
+    <string name="st_jump_text">想随时随地跳跃吗？新增独立跳跃键，让林克站立或奔跑时都能像从崖边一样起跳。（模组 › 随地跳跃）</string>
+    <string name="st_double_text">还要开启空中二段跳吗？</string>
+    <string name="st_sing_title">开口唱出曲目</string>
+    <string name="st_sing_text">想试试对着麦克风哼唱、清唱或吹口哨来演奏风之杖的曲目吗？（实验性功能；声音仅在本机分析，绝不录音）\n\n否则将使用屏幕上的两个音符板进行指挥。</string>
+    <string name="st_sing_yes">试试哼唱</string>
+    <string name="st_sing_no">使用音符板</string>
+    <string name="st_yes">是</string>
+    <string name="st_no">否</string>
+    <string name="opt_render_aspect">宽屏</string>
+    <string name="opt_render_aspect_hint">匹配屏幕比例：游戏按你的屏幕纵横比渲染，两侧视野更广；HUD 界面在屏幕边缘保持原有比例</string>
+    <string name="opt_view_zoom">视野范围</string>
+    <string name="opt_view_zoom_original">原版</string>
+    <string name="opt_view_zoom_hint">拉远镜头以看清林克周围更多区域。在画面上双指捏合也可调整</string>
+    <string name="opt_view_pinch">双指捏合缩放</string>
+    <string name="opt_view_pinch_hint">在画面上双指捏合可调整视野范围。关：视野恢复原版，仅通过“画面 &gt; 屏幕 &gt; 视野范围”调整</string>
+    <string name="opt_resolution">渲染分辨率</string>
+    <string name="opt_rumble">震动</string>
+    <string name="opt_rumble_hint">手柄震动；若手柄不支持震动或使用触屏游玩，则由本机震动</string>
+    <string name="opt_rumble_hint_missing">由本机震动：%1$s 的震动无法传给本设备上的应用（原因见：手柄 &gt; 手柄详情）</string>
+    <string name="opt_rupees_change">仅变化时显示卢比</string>
+    <string name="opt_rupees_change_hint">获得或消费卢比时淡入显示卢比数量，数秒后自动淡出</string>
+    <string name="opt_minimap">小地图</string>
+    <string name="opt_minimap_hint">在电视画面一角显示 GamePad 风格的地图：大海原上显示已绘岛屿和赤狮之王，迷宫内显示房间，其余场景显示平面图。点击可切换尺寸，在“屏幕布局”中可拖动位置，长按打开大地图</string>
+    <string name="opt_minimap_style">地图风格</string>
+    <string name="opt_minimap_inside">室内小地图</string>
+    <string name="opt_minimap_pictures">地图贴图</string>
+    <string name="opt_minimap_pictures_hint">岛屿、迷宫房间与室内平面图：“重绘”重新绘制平滑锐利的边缘，“高清”清晰放大 GamePad 原图，“原版”保持原样（大屏上略柔和），“地形”以俯视真实地貌着色呈现岛屿与地面（迷宫中显示已探索的房间）</string>
+    <string name="opt_fullmap">全屏大地图</string>
+    <string name="opt_fullmap_hint">全屏显示整张大海原海图：支持捏合缩放，从全部海域一直放大到岛屿地表。也可通过长按小地图，或点击 + 菜单海图上的地图按钮打开</string>
+    <string name="opt_fullmap_pictures">大地图贴图</string>
+    <string name="opt_fullmap_deco">地图装饰边框</string>
+    <string name="opt_fullmap_deco_hint">显示带海域坐标字母数字的羊皮纸边框、风向罗盘和菜单蓝色背景；关：仅显示简洁地图</string>
+    <string name="opt_chart_pictures">+ 菜单海图</string>
+    <string name="opt_chart_pictures_hint">+ 菜单中的大海原海图与迷宫地图：使用游戏原图，或按“地图贴图”风格重绘（点击操作保持不变）</string>
+    <string name="fullmap_button">全屏大地图</string>
+    <string name="opt_minimap_sea_zoom">海上缩放</string>
+    <string name="opt_minimap_sea_zoom_hint">小地图显示的大海原范围：“自动”在“地形”模式下显示四分之一格海域（按岛屿真实比例），其余模式下显示一整格</string>
+    <string name="opt_minimap_face">林克头像</string>
+    <string name="opt_minimap_face_hint">在地图上的当前位置显示林克头像；关：仅显示红色箭头，避免遮挡岛屿</string>
+    <string name="opt_minimap_mark_size">林克标记大小</string>
+    <string name="opt_minimap_arrow_colour">箭头颜色</string>
+    <string name="opt_minimap_move_zoom">移动时缩放</string>
+    <string name="opt_minimap_move_zoom_hint">林克奔跑或驾船航行时地图自动拉近，停下时恢复</string>
+    <string name="opt_minimap_names">岛屿名称</string>
+    <string name="opt_minimap_names_hint">在大海原上，在每座已绘岛屿下方显示名称</string>
+    <string name="opt_minimap_opacity">地图不透明度</string>
+    <string name="opt_minimap_fade">移动时变淡</string>
+    <string name="opt_minimap_fade_hint">林克或小船移动时地图变为半透明，停下后恢复</string>
+    <string name="opt_minimap_fade_opacity">移动时不透明度</string>
+    <string name="opt_minimap_wind">风向箭头</string>
+    <string name="opt_minimap_wind_hint">在地图角落的小表盘上以箭头指示当前风向</string>
+    <string name="opt_minimap_wind_swipe">滑动表盘改风向</string>
+    <string name="opt_minimap_wind_swipe_hint">从风向表盘向外滑动即可立刻转向该风向，无需暂停、随时可用且无需演奏风之歌。手柄操作：按住 − 并推动右摇杆，松开 − 确认</string>
+    <string name="opt_minimap_charts">藏宝图提示</string>
+    <string name="opt_minimap_charts_hint">在大海原上，若林克拥有当前海域的藏宝图且宝藏尚未打捞，地图旁会一并显示该藏宝图的 X 标记及林克位置</string>
+    <string name="opt_minimap_buttons">地图开关按钮</string>
+    <string name="opt_minimap_buttons_hint">在地图旁显示隐藏按钮（隐藏后可通过地图按钮重新呼出）</string>
+    <string name="minimap_chart_treasure">藏宝图 %1$d</string>
+    <string name="minimap_chart_triforce">三角力量海图 %1$d</string>
+    <string name="opt_minimap_corner">显示位置</string>
+    <string name="opt_minimap_size">尺寸</string>
+    <string name="opt_minimap_size_hint">点击地图或在手柄上短按 − 也可循环切换尺寸</string>
+    <string name="opt_minimap_turn">地图朝向</string>
+    <string name="opt_minimap_marks">进度标记</string>
+    <string name="opt_minimap_marks_hint">在地图对应位置显示“游戏进度”中的收集项：仅显示未收集，或全部显示</string>
+    <string name="opt_saves">存档管理</string>
+    <string name="opt_shaders">清除着色器缓存</string>
+    <string name="opt_shaders_hint">重启游戏并按首次启动流程重新编译</string>
+    <string name="opt_controls_blind">盲操手柄视图</string>
+    <string name="opt_controls_blind_hint">投屏到另一块屏幕游玩时：按键始终固定在原位，超大功能键、浮动摇杆、每个按键带独立震动反馈。关：使用你的常规触屏布局</string>
+    <string name="opt_controls_edit_blind">编辑盲操布局</string>
+    <string name="opt_controls_edit_blind_hint">盲操手柄视图专属布局：可移动、缩放、改变形状或隐藏每个按键。重置可恢复默认位置</string>
+    <string name="opt_blind_face">右侧功能键</string>
+    <string name="opt_blind_face_hint">菱形：A、B、X、Y 位于各自位置。滑动：拇指按在圆环内任意位置并滑动——上 X、右 A、下 B、左 Y（按住不放即持续按下），轻点为 A</string>
+    <string name="opt_classic_face">右侧功能键（经典）</string>
+    <string name="blind_face_diamond">菱形</string>
+    <string name="blind_face_swipe">滑动</string>
+    <string name="opt_controls_tv_backdrop">手柄视图中显示电视画面</string>
+    <string name="opt_controls_tv_backdrop_hint">投屏到另一块屏幕时：在按键背后淡入显示电视画面，替代暗化的 GamePad 画面，低头看手机也不会错过画面。屏幕切换键仍可查看 GamePad</string>
+    <string name="opt_show_sticks">显示摇杆</string>
+    <string name="opt_show_sticks_hint">关：隐藏摇杆图形，仍可在空白屏幕处直接操控</string>
+    <string name="opt_stick_follows">左摇杆跟随拇指</string>
+    <string name="opt_stick_follows_hint">拇指滑出左摇杆边缘时，摇杆会随之移动。关：摇杆固定在原位</string>
+    <string name="opt_z_latch">ZL / ZR 点按锁定</string>
+    <string name="opt_z_latch_hint">开：点按 ZL 保持锁定直到再次点按，点按 ZR 保持下蹲或举盾。关：ZL 与 ZR 仅在按住时生效</string>
+    <string name="opt_slot">即时存档 %1$d</string>
+    <string name="opt_slot_empty">空</string>
+    <string name="opt_slot_incompatible">%1$s · 来自其他版本，无法读取</string>
+    <string name="opt_slot_load">读取</string>
+    <string name="opt_slot_save">保存</string>
+    <string name="opt_start_mode">启动时行为</string>
+    <string name="opt_start_mode_hint">在进入片头前：选择即时存档，或直接回到上次离开游戏时的位置</string>
+    <string name="opt_steer">移动方向保持</string>
+    <string name="opt_steer_hint">镜头转动时林克保持原有行进方向；推动（或松开）摇杆即可恢复按镜头方向移动</string>
+    <string name="opt_steer_resync">摇杆重新同步阈值</string>
+    <string name="opt_steer_resync_hint">摇杆移动多大幅度后恢复按镜头方向行进。数值越低响应越灵敏</string>
+    <string name="opt_steer_swing">镜头自动回正至林克背后</string>
+    <string name="opt_steer_swing_delay">自动回正延迟</string>
+    <string name="opt_steer_swing_delay_hint">未操作右摇杆，或朝镜头方向奔跑后等待的时间</string>
+    <string name="opt_steer_swing_hint">林克奔跑且未操作右摇杆时自动回正镜头</string>
+    <string name="opt_swipe_boat">航行时滑动速度</string>
+    <string name="opt_swipe_boat_hint">林克驾船航行时滑动转动镜头的倍率加成。望远镜及其他第一人称视角不受影响</string>
+    <string name="opt_swipe_speed">滑动速度</string>
+    <string name="opt_to_inventory">返回道具栏</string>
+    <string name="opt_touch_camera">镜头操控（右半屏）</string>
+    <string name="opt_touch_camera_hint">摇杆：类似右模拟摇杆。滑动：镜头随手指滑动转动</string>
+    <string name="opt_touch_hints">触屏操作提示</string>
+    <string name="opt_touch_hints_hint">首次触屏游玩小游戏或操作游戏内菜单时显示操作说明。重新开启后所有提示会再次显示一遍</string>
+    <string name="opt_button_ring">按键外环样式</string>
+    <string name="opt_button_ring_compass">罗盘</string>
+    <string name="opt_button_ring_clock">月相钟</string>
+    <string name="opt_button_ring_hint">圆形按键与摇杆采用航行界面中青铜罗盘环（粗边）或月相钟环（细边）风格</string>
+    <string name="opt_link_poses">按键图标显示林克动作</string>
+    <string name="opt_link_poses_hint">跳跃、下蹲、翻滚、贴墙走、举起、投掷、放下、打开、抓取与拾取按钮将直接以游戏内林克模型绘制动画图标。关：显示简洁符号</string>
+    <string name="opt_zl_defeat">目标击败后的 ZL 行为</string>
+    <string name="opt_zl_defeat_hint">当 ZL 锁定的敌人被击败时：“松开”使点按的 ZL 解除锁定（按住则与原版一致）；“下一目标”自动锁定范围内的下一个敌人（若无目标，点按的 ZL 会解除）；“所有敌人”使 ZL 保持开启，即使范围内暂无敌人也会自动锁定新进入范围的敌人，并优先切换至更近的敌人（点按或按住均生效）</string>
+    <string name="opt_zl_defeat_release">松开</string>
+    <string name="opt_zl_defeat_next">下一目标</string>
+    <string name="opt_zl_defeat_every">所有敌人</string>
+    <string name="opt_upscale">画面放大算法</string>
+    <string name="opt_upscale_hint">画面放大至屏幕的方式：“锐利”在较低渲染分辨率下保持边缘清晰，“像素点对点”将每个渲染像素呈现为清晰的方块</string>
+    <string name="opt_warp">传送（开发者）</string>
+    <string name="opt_warp_hint">前往游戏中的任意场景、房间与出生点</string>
+    <string name="packs_about">可从 .zip、.rar 和 .7z 文件导入模组：包括 Cemu 画面包（如来自 GameBanana 或 GitHub）和普通游戏文件模组（含 content 文件夹）。目前已支持代码补丁（patch_*.asm）、游戏文件替换、像素着色器替换与纹理过滤规则；暂不支持顶点着色器与纹理分辨率规则。代码补丁仅对对应游戏版本生效。开关模组包或更改其设置需重启后生效。</string>
+    <string name="packs_delete">删除模组包</string>
+    <string name="packs_delete_confirm">确定要从本设备删除此模组包吗？</string>
+    <string name="packs_details">详情</string>
+    <string name="packs_order">加载顺序</string>
+    <string name="packs_order_note">上方先加载。若多个模组包修改了同一游戏文件、着色器或代码，下方优先覆盖。拖动 ≡ 可调整顺序；手柄请按 A 选中后上下移动。</string>
+    <string name="packs_per_file">按存档独立配置</string>
+    <string name="packs_per_file_hint">每个存档拥有独立的模组包、预设与加载顺序。选择配置不同的存档时会自动重启游戏以加载对应模组</string>
+    <string name="packs_file_hint">下方为当前存档所使用的模组包</string>
+    <string name="packs_file_running">游戏当前正运行存档 %1$d 的模组包。修改其他存档的配置无需重启，选择该存档时会自动加载。</string>
+    <string name="packs_switched">已启用存档 %1$d 的模组包。请再次选择存档 %1$d 开始游玩。</string>
+    <string name="packs_switch_ask">存档 %1$d 使用了不同的模组包。立即重启游戏并加载它们吗？点击取消将返回存档选择界面。</string>
+    <string name="packs_loading">正在加载存档 %1$d 及其模组包…</string>
+    <string name="packs_order_moving">正在移动：按上 / 下调整，再按一次确认放置</string>
+    <string name="packs_order_over">覆盖 %1$s</string>
+    <plurals name="packs_order_files">
+        <item quantity="one">%1$s：%2$d 个文件</item>
+        <item quantity="other">%1$s：%2$d 个文件</item>
+    </plurals>
+    <string name="packs_folder">文件夹：packs/%s</string>
+    <string name="packs_groups">补丁组：%1$d 个适配当前游戏版本，%2$d 个适配其他版本</string>
+    <string name="packs_import">导入模组包</string>
+    <string name="packs_import_hint">选择一个或多个 .zip、.rar 或 .7z 文件；也支持 GameCube 玩家模型（为 GameCube 随机化器制作、包含 Link.arc 的模型包），导入时会自动转换为 HD 格式</string>
+    <string name="packs_gc_model_name">GameCube 玩家模型：%1$s</string>
+    <string name="packs_gc_model_desc">由 GameCube 玩家模型转换而来。请在玩家模型页面为存档选择使用</string>
+    <string name="packs_gc_model_desc_by">由 %1$s 制作的 GameCube 玩家模型转换而来。请在玩家模型页面为存档选择使用</string>
+    <string name="packs_gc_converting" formatted="true">正在转换玩家模型 %1$d / %2$d：%3$s（%4$d %%）</string>
+    <string name="packs_gc_imported_n">%1$d 个 GameCube 玩家模型</string>
+    <string name="packs_gc_model">GameCube 玩家模型</string>
+    <string name="packs_gc_model_hint">各存档游玩时的角色外观：林克或已导入的 %1$d 个模型之一</string>
+    <string name="packs_gc_off">林克（默认）</string>
+    <string name="packs_gc_current">当前使用</string>
+    <string name="packs_gc_switching">正在准备 %1$s…</string>
+    <string name="packs_gc_model_about">从 GameCube 自定义模型包导入的角色模型。每个存档可单独指定：先选择存档，再选择模型。游戏内立即生效，无需重启；同样兼容随机化器存档。</string>
+    <string name="packs_gc_file_hint">每个存档可独立设置模型，游玩该存档时自动切换</string>
+    <string name="packs_gc_report">转换详情</string>
+    <string name="packs_gc_trimming">正在清理空间：为之前的玩家模型仅保留必要文件…</string>
+    <string name="packs_none">尚未导入任何模组包。</string>
+    <string name="packs_on_count">已开启 %d 项</string>
+    <string name="packs_preset">预设</string>
+    <string name="packs_restart">立即重启</string>
+    <string name="packs_restart_note">更改将在重启后生效；变动的代码届时会重新编译（短时间编译，若之前使用过相同组合则无需编译）。</string>
+    <string name="packs_title_hint">开启包含代码补丁的模组包后，请先从标题画面启动一次并在那里读取冒险日志，以便模组包在加载时完成初始化。开启前创建的即时存档不会包含其初始化状态。</string>
+    <string name="packs_unsupported">暂不支持：%s</string>
+    <string name="packs_versions">适用版本：%s（与当前游戏版本不符）</string>
+    <string name="perf_show">显示性能浮窗</string>
+    <string name="preset_about">预设包含存档中的剧情数据（道具、心之容器、曲目、海图、各场景的机关与宝箱、剧情标记）以及一个场景位置。传送至预设会将该剧情载入当前游戏，但除非你在游戏内手动保存，否则不会改动你的原有存档。预设仅保存在本设备中。</string>
+    <string name="preset_ask">%1$s\n\n要使用此剧情预设并传送至该处吗？在重新读取你的存档之前，它会临时替换当前游玩的剧情状态。</string>
+    <string name="preset_custom">自定义</string>
+    <string name="preset_delete">删除</string>
+    <string name="preset_guess_hint">针对本设备推荐：%1$s</string>
+    <string name="preset_hint">载入某个存档或已保存节点的剧情状态并传送至对应位置</string>
+    <string name="preset_song_scenes">学歌场景</string>
+    <string name="preset_song_scenes_hint">即将学会某首曲目之前的剧情节点，林克正位于石碑或导师面前</string>
+    <string name="preset_song_scenes_about">每项都会载入学会该曲目之前的内置剧情预设，并将林克置于教学点前（如石碑或托特）。阅读石碑或与导师对话，随后在游戏提示时取出风之杖演奏即可。</string>
+    <string name="preset_import">导入存档文件…</string>
+    <string name="preset_import_hint">选择 WWHD 的 cking.sav、GameCube 的 .gci 存档（美版、欧版、日版）或预设文件（.wwp）；支持一次多选，每个已用槽位都会生成一个预设</string>
+    <string name="preset_save">将当前剧情存为预设</string>
+    <string name="preset_save_hint">记录此时此地：截至目前的剧情进度与你刚进入的场景</string>
+    <string name="preset_title">剧情预设</string>
+    <string name="preset_warp">传送</string>
+    <string name="start_states_loading">正在读取即时存档…</string>
+    <string name="start_states_pad_hint">手柄：D-pad 移动 · 右侧按键确认 · 下方按键正常启动游戏</string>
+    <string name="start_states_title">继续游戏</string>
+    <string name="start_states_title_hint">按常规方式启动游戏</string>
+    <string name="state_overwrite">替换槽位 %1$d 中的即时存档吗？</string>
+    <string name="touch_camera_stick">摇杆</string>
+    <string name="touch_camera_swipe">滑动</string>
+    <string name="warp_about">如同穿过一扇门一样，立刻将林克传送至指定场景。剧情进度保持与你存档一致，场景中的人物与物件取决于当前进度（也可手动指定层级）。仅在希望保留新位置时才需在游戏内保存。</string>
+    <string name="warp_going">正在传送至 %1$s</string>
+    <string name="warp_layer">场景层级</string>
+    <string name="warp_layer_auto">按剧情</string>
+    <string name="warp_layer_hint">加载该场景的哪一个版本；“按剧情”将根据你的游戏进度自动选择</string>
+    <string name="warp_no_save">请先读取一个存档。</string>
+    <string name="warp_reading">正在从游戏文件中读取场景列表…（需数秒，仅首次执行）</string>
+    <string name="warp_spawn">房间 %1$d · 出生点 %2$d</string>
+    <string name="warp_test">测试浮窗</string>
+    <string name="warp_test_hint">游戏画面上方的快捷面板：点击 ✓ / ✗ 标记点位并传送至下一处；结果保存于 warp_tests.tsv</string>
+    <string name="warp_where">当前：%1$s · 房间 %2$s · 出生点 %3$s · 层级 %4$s</string>
+<string-array name="ao_modes">
+        <item>原始（与 Wii U 一致）</item>
+        <item>中心修正</item>
+        <item>中心 + 噪点修正</item>
+    </string-array>
+    <string-array name="aspect_modes">
+        <item>原始 16:9（黑边）</item>
+        <item>拉伸至全屏</item>
+        <item>填满屏幕（裁剪边缘）</item>
+    </string-array>
+    <string-array name="minimap_styles">
+        <item>方形（羊皮纸）</item>
+        <item>圆形（罗盘）</item>
+    </string-array>
+    <string-array name="minimap_insides">
+        <item>填充</item>
+        <item>仅轮廓（透明）</item>
+    </string-array>
+    <string-array name="minimap_pictures">
+        <item>重绘</item>
+        <item>高清</item>
+        <item>原始</item>
+        <item>地形</item>
+    </string-array>
+    <string-array name="chart_pictures">
+        <item>游戏原版</item>
+        <item>重绘</item>
+        <item>高清</item>
+        <item>地形</item>
+    </string-array>
+    <string-array name="minimap_mark_sizes">
+        <item>小</item>
+        <item>标准</item>
+        <item>大</item>
+        <item>特大</item>
+    </string-array>
+    <string-array name="minimap_arrow_colours">
+        <item>红色</item>
+        <item>橙色</item>
+        <item>黄色</item>
+        <item>绿色</item>
+        <item>青色</item>
+        <item>蓝色</item>
+        <item>粉色</item>
+        <item>白色</item>
+    </string-array>
+    <string-array name="minimap_move_zooms">
+        <item>关</item>
+        <item>1.5x</item>
+        <item>2x</item>
+        <item>3x</item>
+    </string-array>
+    <string-array name="minimap_sea_zooms">
+        <item>自动</item>
+        <item>1 格</item>
+        <item>1/2 格</item>
+        <item>1/3 格</item>
+        <item>1/4 格</item>
+    </string-array>
+    <string-array name="minimap_corners">
+        <item>左下角</item>
+        <item>左上角</item>
+        <item>右上角</item>
+        <item>右下角</item>
+        <item>自定义位置（屏幕布局）</item>
+    </string-array>
+    <string-array name="minimap_sizes">
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+    </string-array>
+    <string-array name="minimap_turns">
+        <item>正北朝上</item>
+        <item>随林克旋转</item>
+    </string-array>
+    <string-array name="minimap_marks">
+        <item>关</item>
+        <item>仅未收集</item>
+        <item>全部</item>
+    </string-array>
+    <string-array name="progress_filters">
+        <item>全部</item>
+        <item>未收集项</item>
+    </string-array>
+    <string-array name="pmap_shows">
+        <item>已找到</item>
+        <item>已找到和未收集</item>
+        <item>仅未收集</item>
+    </string-array>
+    <string-array name="pmap_kinds">
+        <item>全部</item>
+        <item>心之容器与碎片</item>
+        <item>海图与宝藏</item>
+        <item>道具</item>
+        <item>迷宫</item>
+    </string-array>
+    <string-array name="auto_state_modes">
+        <item>关</item>
+        <item>每 2 分钟</item>
+        <item>每 5 分钟</item>
+        <item>每 10 分钟</item>
+    </string-array>
+    <string-array name="display_res_modes">
+        <item>自动</item>
+        <item>完整（经典）</item>
+    </string-array>
+    <string-array name="invert_camera_y_modes">
+        <item>关</item>
+        <item>第一人称与瞄准</item>
+        <item>始终</item>
+        <item>仅普通视角</item>
+    </string-array>
+    <string-array name="item_ring_paces">
+        <item>继续运行</item>
+        <item>慢动作</item>
+        <item>暂停</item>
+    </string-array>
+    <string-array name="layouts">
+        <item>TV 主画面 + GamePad 画中画</item>
+        <item>TV 与 GamePad 并排</item>
+        <item>TV 画面，按 + 切换 GamePad</item>
+        <item>GamePad 主画面 + TV 画中画</item>
+        <item>TV 画面，按需显示 GamePad</item>
+    </string-array>
+    <string-array name="preset_steps">
+        <item>最低</item>
+        <item>低</item>
+        <item>中</item>
+        <item>高</item>
+    </string-array>
+    <string-array name="record_thread_modes">
+        <item>自动</item>
+        <item>开</item>
+        <item>关</item>
+    </string-array>
+    <string-array name="render_aspect_modes">
+        <item>原始 16:9</item>
+        <item>适配屏幕比例</item>
+    </string-array>
+    <string-array name="start_modes">
+        <item>开场画面</item>
+        <item>提示即时存档</item>
+        <item>加载上次游玩进度</item>
+    </string-array>
+    <string-array name="steer_modes">
+        <item>跟随视角（原版）</item>
+        <item>转动视角时保持方向</item>
+        <item>按住摇杆时保持方向</item>
+    </string-array>
+    <string-array name="upscale_modes">
+        <item>双线性（经典）</item>
+        <item>锐利</item>
+        <item>像素完美</item>
+    </string-array>
+    <string-array name="wiiu_buttons">
+        <item>A</item>
+        <item>B</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>L</item>
+        <item>R</item>
+        <item>ZL</item>
+        <item>ZR</item>
+        <item>−（减号）</item>
+        <item>+（加号）</item>
+        <item>左摇杆按下</item>
+        <item>右摇杆按下</item>
+        <item>十字键上</item>
+        <item>十字键下</item>
+        <item>十字键左</item>
+        <item>十字键右</item>
+    </string-array>
+    <!-- setup, dialogs and screens around the menu -->
+    <string name="setup_text">未找到游戏文件，或文件与此构建版本不匹配。\n\n本应用仅包含根据您自己的游戏副本重新编译的代码，需要同一份转储中提取的游戏文件。请在电脑上提取（参见 README.md：tools/wudextract.py），然后将生成的文件夹（内含 code/、content/ 和 meta/）复制到：\n\n%1$s\n\n例如：adb push game /sdcard/Games/ZeldaWWHD/\n\n问题：%2$s</string>
+    <string name="storage_perm_text">为了将游戏文件、存档、即时存档和模组存放在共享的 Games 文件夹（%1$s）中，方便访问并在卸载应用后保留，请授予“所有文件访问权限”。</string>
+    <string name="storage_perm_allow">允许文件访问</string>
+    <string name="storage_perm_skip">改用应用文件夹</string>
+    <string name="setup_retry">重新检查</string>
+    <string name="setup_welcome">欢迎！\n\n本应用不包含任何游戏文件。它用于运行您自己的 Wii U 版《塞尔达传说：风之杖 HD》（美版、欧版或日版）。\n\n请将以下三个文件放到此设备上，然后一起选择：\n•  光盘镜像（.wux 或 .wud）\n•  对应的光盘密钥（与镜像同名的 .key 文件）\n•  主机通用密钥（common.key）\n\n或者选择您的游戏 Cemu 归档（.wua），无需密钥。\n\n应用随后会提取游戏文件（约 1.7 GB）并为此设备准备游戏代码。该过程仅需执行一次，耗时取决于设备处理器性能。</string>
+    <string name="setup_problem">找到的游戏文件无法使用：%1$s</string>
+    <string name="setup_extract">从光盘镜像或 .wua 提取…</string>
+    <string name="setup_extract_files">选择游戏文件…</string>
+    <string name="extract_missing">请同时选择光盘镜像、对应的光盘密钥和主机通用密钥（长按第一个文件，再点选其余文件）：
+
+%1$s 镜像文件（.wux 或 .wud）
+%2$s 对应的光盘密钥（与镜像同名的 .key 文件）
+%3$s common.key
+
+或者选择游戏的 Cemu 归档（.wua）。
+
+如果文件选择器未显示您的文件，请将它们直接放入 Download 文件夹并在选择器中打开“下载”。</string>
+    <string name="extract_bad_key">密钥文件必须包含 16 字节或 32 位十六进制字符。</string>
+    <string name="extract_running">正在从光盘镜像提取游戏…</string>
+    <string name="extract_detail">%1$d / %2$d MB（%3$.0f MB/s）</string>
+    <string name="extract_detail_short">%1$d / %2$d MB</string>
+    <string name="work_channel">游戏安装</string>
+    <string name="work_extracting">正在提取游戏文件</string>
+    <string name="work_compiling">正在准备游戏代码</string>
+    <string name="space_title">可用存储空间不足</string>
+    <string name="space_text">此步骤需要约 %1$d MB 可用空间，当前仅剩 %2$d MB。请释放部分空间后重试。</string>
+    <string name="extract_failed">提取失败：%1$s</string>
+    <string name="compile_running">正在为此设备准备游戏代码…\n\n此过程仅需执行一次，耗时取决于设备处理器：高性能设备仅需数分钟，较慢设备需要更长时间。期间您可以离开应用，它会在后台继续运行（可查看通知栏）；即使应用关闭，下次启动也会从中断处继续。</string>
+    <string name="compile_detail">第 %1$d / %2$d 部分（%3$d:%4$02d）</string>
+    <string name="compile_detail_split">正在拆分游戏代码（%1$d:%2$02d）</string>
+    <string name="compile_failed">准备游戏代码失败：%1$s</string>
+    <string name="menu_about">关于与许可</string>
+    <string name="compile_continue">继续</string>
+    <string name="compile_stopping">正在停止…</string>
+    <string name="compile_cancelled">游戏代码准备已取消。下次启动时将从中断处继续。</string>
+    <string name="res_original">原始（%1$s）</string>
+    <string name="res_scaled_up">%1$s×（%2$s，更高 GPU 负载）</string>
+    <string name="res_scaled_down">%1$s×（%2$s，更低 GPU 负载）</string>
+    <string name="res_restart_now">立即重启</string>
+    <string name="res_restart_later">稍后</string>
+    <string name="backup_title">导入 / 导出存档</string>
+    <string name="backup_export_title">导出</string>
+    <string name="backup_game_save">游戏存档</string>
+    <string name="backup_states">即时存档（%1$d MB）</string>
+    <string name="backup_save_file">另存为文件…</string>
+    <string name="backup_scanning">正在查找存档…</string>
+    <string name="backup_exporting">正在导出…</string>
+    <string name="backup_exported">已导出至“%1$s”。</string>
+    <string name="backup_import_how">请选择通过“导出”生成的备份（WindWakerHD backup ….zip）、GameCube 版《风之杖》存档（.gci，美版、欧版或日版：将转换为您的游戏存档，包含全部三个冒险日志），或者同时选择原始文件（长按第一个，再点选其余文件）：游戏存档的 cking.sav 及其他 cking….sav 文件，即时存档的 slot1–5.bin 和 .png 文件。如果选择器未显示，请将文件直接放入 Download 并在选择器中打开“下载”。</string>
+    <string name="backup_choose_files">选择文件…</string>
+    <string name="backup_picked_files">所选文件</string>
+    <string name="backup_from_gc">GameCube 存档 %1$s，已转换：全部三个冒险日志</string>
+    <string name="backup_nothing_files">所选文件中未找到游戏存档（cking.sav）或即时存档（slot1–5.bin）。</string>
+    <string name="backup_import_title">导入（将覆盖现有存档）</string>
+    <string name="backup_import_save">游戏存档（来自 %1$s）</string>
+    <string name="backup_import_states">即时存档：槽位 %1$s</string>
+    <string name="backup_import_go">导入</string>
+    <string name="backup_importing">正在导入…</string>
+    <string name="backup_imported_states">即时存档已导入。来自其他应用构建版本的即时存档无法加载。</string>
+    <string name="backup_imported_save">游戏存档已导入。游戏现在将重启以使用新存档（原存档已保留在 save-before-import 中）。</string>
+    <string name="backup_failed">失败：%1$s</string>
+    <string name="fg_title">帧生成（Lossless Scaling）</string>
+    <string name="fg_no_dll">需要 Lossless.dll</string>
+    <string name="fg_bad_dll">此文件无法使用：%1$s</string>
+    <string name="fg_dll_untested">Lossless.dll 已安装且帧生成已开启，但此版本的着色器尚未在本应用中测试，生成的画面可能异常。如出现问题，请选择其他版本的 Lossless.dll（README 中列出了已测试版本）。</string>
+    <string name="fg_not_working">未生效</string>
+    <string name="fg_risk_title">此 GPU 上的帧生成</string>
+    <string name="fg_risk_text">在此 GPU（%1$s）上，帧生成可能导致 GPU 挂起，进而引发游戏崩溃，极少数情况下甚至会导致整机卡死或重启。\n\n如果游戏崩溃，下次启动时的弹窗会提供关闭帧生成启动的选项。</string>
+    <string name="fg_risk_accept">仍然开启</string>
+    <string name="fg_risk_keep_off">保持关闭</string>
+    <string name="fg_dll_ok">Lossless.dll 已就绪，帧生成已开启。</string>
+    <string name="perf_fps">帧率</string>
+    <string name="perf_frame">帧时间</string>
+    <string name="perf_cpu">CPU 负载（本应用）</string>
+    <string name="perf_gpu">GPU 负载（及帧生成耗时）</string>
+    <string name="perf_temp_cpu">CPU 温度</string>
+    <string name="perf_temp_gpu">GPU 温度</string>
+    <string name="perf_temp_bat">电池温度</string>
+    <string name="perf_settings">设置（分辨率、特效、GPU 驱动）</string>
+    <string name="perf_move_hint">拖动以移动 · 完成后点击空白处</string>
+    <string name="start_last_loading">正在加载上次游玩进度…</string>
+    <string name="start_last_unusable">无法加载上次游玩进度（由其他游戏或应用版本保存）。</string>
+    <string name="quit_saving">正在保存当前游玩进度…</string>
+    <string name="opt_ok">确定</string>
+    <string name="bench_offer_title">查找最佳设置</string>
+    <string name="bench_offer_text">进行约 2 分钟的简短测试，为此设备找到合适的画面设置。测试期间游戏会启动，但画面隐藏且静音，不会影响您的存档。测试完成后您可自行决定是否应用推荐结果。</string>
+    <string name="bench_offer_dll">帧生成：如果您拥有 Lossless Scaling（Steam）并希望使用帧生成，请现在选择其 Lossless.dll，以便测试将其纳入评估。</string>
+    <string name="bench_wide">宽屏（适配您的屏幕比例）</string>
+    <string name="bench_show_game">测试时显示游戏画面</string>
+    <string name="bench_with_fg">包含帧生成</string>
+    <string name="bench_choose_dll">选择 Lossless.dll</string>
+    <string name="bench_not_now">暂不</string>
+    <string name="bench_start">开始测试</string>
+    <string name="bench_step_boot">正在启动游戏…</string>
+    <string name="bench_shaders">正在准备着色器：已完成 %1$d 个</string>
+    <string name="bench_step_warm">正在准备…</string>
+    <string name="bench_step_warp">正在加载岛屿…</string>
+    <string name="bench_step_island">正在测试：岛屿</string>
+    <string name="bench_step_check">正在检查结果…</string>
+    <string name="bench_live">%1$.1f fps · %2$.2f× · %3$d×%4$d</string>
+    <string name="bench_failed_title">测试未能完成</string>
+    <string name="bench_failed_text">中断于：%1$s。您的设置保持不变。您可以随时在“选项 &gt; 画面”中重新运行测试。</string>
+    <string name="bench_close">关闭</string>
+    <string name="bench_again">重试</string>
+    <string name="bench_interrupted">测试期间应用离开了前台（息屏或切换至其他应用）</string>
+    <string name="bench_result_title">此设备的推荐设置</string>
+    <string name="bench_result_60">%1$s：60 fps，渲染分辨率最高 %2$s×（需要时自动降低）</string>
+    <string name="bench_result_30">%1$s：30 fps，渲染分辨率最高 %2$s×（需要时自动降低）</string>
+    <string name="bench_result_fg">%1$s（开启帧生成）：30 fps 翻倍至 60 fps，渲染分辨率最高 %2$s×（需要时自动降低）</string>
+    <string name="bench_fg_no">帧生成在此设备上未能达到 60 fps，因此推荐方案未启用帧生成。</string>
+    <string name="bench_fg_crashed">测试尝试帧生成时游戏意外停止，因此不建议在此设备上使用帧生成。</string>
+    <string name="bench_now">当前：%1$s</string>
+    <string name="bench_keep">保留我的设置</string>
+    <string name="bench_apply">应用推荐</string>
+    <string name="packs_importing">正在导入…</string>
+    <string name="packs_imported">已导入：</string>
+    <string name="packs_import_failed">未导入：</string>
+    <string name="packs_applies">为当前游戏版本修补游戏代码</string>
+    <string name="packs_other_version">适用于其他游戏版本：在此不生效</string>
+    <string name="packs_error">无法使用：%s</string>
+    <string name="packs_nothing">没有此移植版可用的内容</string>
+    <string name="packs_restart_ask">模组包更改需重启后生效。立即重启游戏？自上次存档以来的进度将会丢失。</string>
+    <string name="language_restart">重启后游戏将使用新语言。</string>
+    <string name="menu_language_restart">重启后菜单将使用新语言。</string>
+    <string name="cache_loading">正在加载着色器缓存…</string>
+    <string name="cache_loading_detail">已准备 %1$,d 个着色器变体</string>
+    <string name="headstart_building">正在游戏文件中查找着色器…（仅此一次）</string>
+    <string name="headstart_building_detail">已找到 %1$,d 个着色器</string>
+    <string name="preset_imported">已导入 %1$d 个预设</string>
+    <string name="preset_import_none">此文件中未找到已使用的《风之杖》存档槽</string>
+    <string name="preset_import_skipped">已跳过 %1$d 个文件</string>
+    <string name="warp_test_title">传送测试</string>
+    <string name="warp_test_auto_off">自动：关</string>
+    <string name="warp_test_auto_on">自动：开</string>
+    <string name="warp_test_auto_secs">%1$d 秒</string>
+    <string name="warp_test_auto_event">已加载；自动模式正在等待过场动画/对话结束（最多 20 秒）</string>
+    <string name="warp_test_last">上次结果：%1$s</string>
+    <string name="warp_test_ready">传送，或使用 ✓ / ✗ 评分并继续</string>
+    <string name="warp_test_loading">正在加载… %1$.0f 秒</string>
+    <string name="warp_test_loaded">加载耗时 %1$.1f 秒</string>
+    <string name="warp_test_stuck">超过 %1$.0f 秒未完成：已卡死。请重启应用（已记录并将跳过）。</string>
+    <string name="warp_test_refused">未执行：正在切换场景。请再次点击传送。</string>
+    <string name="cheat_keep">加载存档后生效；请在游戏内保存以保留效果。</string>
+    <string name="record_thread_restart">此设置将在重启后生效。</string>
+    <string name="gpu_driver_installing">正在安装驱动包…</string>
+    <string name="gpu_driver_install_failed">驱动包安装失败：%1$s</string>
+    <string name="gpu_driver_not_package">这不是有效的驱动包（应为包含 meta.json 和驱动 .so 文件的 .zip）</string>
+    <string name="gpu_driver_installed">%1$s 已安装。立即使用？游戏将会重启。</string>
+    <string name="gpu_driver_use_now">使用并重启</string>
+    <string name="gpu_lost_title">GPU 驱动停止响应</string>
+    <string name="gpu_lost_system">上次游戏因手机的 GPU 驱动挂起而关闭：\n%1$s\n\n这可能是系统驱动存在缺陷导致的。Turnip 驱动通常可以正常运行本游戏。您可以选择一个驱动包（AdrenoTools 格式的 .zip，例如适用于您 Adreno 的新版 Turnip 驱动）以供今后使用，或直接按当前设置启动游戏。</string>
+    <string name="gpu_lost_custom">上次游戏因已安装的 GPU 驱动挂起而关闭：\n%1$s\n\n您可以切回系统驱动、选择其他驱动包，或再次尝试使用此驱动启动游戏。</string>
+    <string name="gpu_lost_unknown_driver">（未知驱动）</string>
+    <string name="gpu_lost_start">启动游戏</string>
+    <string name="gpu_lost_choose">选择驱动文件…</string>
+    <string name="gpu_lost_choose_other">选择其他驱动文件…</string>
+    <string name="gpu_lost_system_driver">切回系统驱动</string>
+    <string name="gpu_driver_later">稍后</string>
+    <string name="gpu_driver_switch">切换至 %1$s？游戏将会重启；更换驱动后首次启动需重新编译管线，耗时较长。</string>
+    <string name="gpu_driver_remove_active">此驱动正在使用中。移除它并使用系统驱动重启？</string>
+    <string name="gpu_driver_failed">游戏无法使用 GPU 驱动 %1$s 启动，已恢复使用系统驱动。您可以在“画面 › GPU 驱动”中重新选择驱动。</string>
+    <string name="crash_title">游戏意外关闭</string>
+    <string name="crash_text">崩溃日志已保存。如需反馈问题（例如在 GitHub 提交 issue），请附上该日志。它包含崩溃位置、应用版本、游戏版本、设备型号及当前设置，不包含任何个人数据。</string>
+    <string name="crash_share">分享崩溃日志</string>
+    <string name="crash_without_fg">关闭帧生成启动</string>
+    <string name="crash_share_all">分享全部崩溃日志</string>
+    <string name="game_log_share">分享游戏日志</string>
+    <string name="game_log_subject">《风之杖 HD》游戏日志</string>
+    <string name="game_log_failed">无法收集游戏日志。</string>
+    <string name="game_log_text">收集本次运行的日志及复现问题所需的信息：应用与游戏版本、设备、GPU 与驱动以及当前设置。仅采集本应用的日志行，不涉及其他应用。不包含任何个人隐私：不含姓名或账号，且会移除文件夹路径、链接、邮箱、网络与蓝牙地址及设备 ID。打包为 zip 后可通过分享菜单发送至您选择的位置。\n\n开启下方开关后还会附带存档文件：您最近一次保存的游戏进度、照片与相册页面。副本中您为林克起的名字将替换为“Link”；您本地的存档不受影响。</string>
+    <string name="game_log_saves">包含存档文件</string>
+    <string name="game_log_share_button">分享</string>
+    <string name="crash_start_game">启动游戏</string>
+    <string name="crash_without_packs">禁用模组包启动</string>
+    <string name="crash_subject">《风之杖 HD》崩溃日志</string>
+    <string name="clear_shaders_text">游戏将在无着色器缓存的状态下重启，如同首次启动：场景出现时会重新编译着色器，因此首次进入各场景时加载较慢且可能卡顿。存档、即时存档与设置均会保留。（未保存的进度将会丢失。）</string>
+    <string name="clear_shaders_restart">清除并重启</string>
+    <string name="on">开</string>
+    <string name="off">关</string>
+    <string name="text_title">输入文字</string>
+    <string name="text_message">最多 %1$d 个字符。</string>
+    <!-- touch controls: the on-screen layout editor (ControlsView), button labels -->
+    <string name="edit_size_minus">尺寸 −</string>
+    <string name="edit_size_plus">尺寸 +</string>
+    <string name="edit_hide">隐藏</string>
+    <string name="edit_show">显示</string>
+    <string name="edit_shape">形状：%1$s</string>
+    <string name="edit_shape_default">标准</string>
+    <string name="edit_shape_round">圆形</string>
+    <string name="edit_shape_oval">椭圆</string>
+    <string name="edit_shape_square">方形</string>
+    <string name="edit_shape_rect">矩形</string>
+    <string name="edit_shape_hex">六边形</string>
+    <string name="edit_shape_diamond">菱形</string>
+    <string name="edit_opacity">透明度 %1$d%%</string>
+    <string name="edit_style_filled">样式：填充</string>
+    <string name="edit_style_outline">样式：轮廓</string>
+    <string name="edit_grid_on">网格：开</string>
+    <string name="edit_grid_off">网格：关</string>
+    <string name="edit_presets">预设</string>
+    <string name="edit_reset">重置</string>
+    <string name="edit_done">完成</string>
+    <string name="edit_help">拖动以移动（开启网格时自动对齐），双指缩放或按“尺寸”调整大小，点击以选中。</string>
+    <string name="edit_opacity_one">透明度：仅所选控件（点击空白处可应用至全部）</string>
+    <string name="edit_opacity_all">透明度：全部控件（点击单个控件可单独调整）</string>
+    <string name="lp_title">布局预设</string>
+    <string name="lp_none">暂无已保存的布局。点击“保存当前”可将正在编辑的布局命名保存。</string>
+    <string name="lp_import">导入</string>
+    <string name="lp_export_all">全部导出</string>
+    <string name="lp_save">保存当前</string>
+    <string name="lp_preset_info">适用于%1$s触控的布局。点击“加载”载入编辑器，点击“完成”保存更改。</string>
+    <string name="lp_delete">删除</string>
+    <string name="lp_delete_confirm">删除此已保存的布局？</string>
+    <string name="lp_export">导出</string>
+    <string name="lp_load">加载</string>
+    <string name="lp_save_title">保存布局（%1$s）</string>
+    <string name="lp_saved">已保存：%1$s</string>
+    <string name="lp_replace">此风格下已存在同名的布局。是否替换？</string>
+    <string name="lp_replace_yes">替换</string>
+    <string name="lp_switch_style">此布局适用于%1$s触控。是否加载并将触控切换为%1$s？</string>
+    <string name="lp_file_all">触控布局</string>
+    <string name="lp_exported">已导出 %1$d 个布局</string>
+    <string name="lp_failed">导出失败：%1$s</string>
+    <string name="lp_imported">已导入 %1$d 个布局</string>
+    <string name="lp_import_skipped">已跳过 %1$d 个</string>
+    <string name="edit_layout_classic">经典布局</string>
+    <string name="edit_layout_flexible">灵动布局：摇杆会在拇指落点处出现</string>
+    <string name="touch_selfie">自拍</string>
+    <string name="opt_item_tap">道具按键</string>
+    <string name="opt_item_tap_hint">配合情境按键使用弓、回旋镖、钩索和抓钩。点按：点按一次进入瞄准，之后每次点按发射，ZL 切换视角，B 收起道具。按住：与原版游戏一致</string>
+    <string name="opt_item_tap_tap">点按</string>
+    <string name="opt_item_tap_hold">按住（与原版一致）</string>
+    <string name="opt_item_tap_focus">瞄准时仅显示瞄准按键</string>
+    <string name="opt_item_tap_focus_hint">当“道具按键”设为“点按”时，瞄准期间仅显示发射键、B（收起）、ZL 和 ZR（切换箭矢类型）；其余道具键、A、+、第一人称、十字键和跳跃键均隐藏，避免误触松开已拉满的弓箭</string>
+    <string name="opt_auto_stow">自动收起道具</string>
+    <string name="opt_auto_stow_hint">开启情境按键后，林克站定不动时，剑及手中其他道具（骷髅锤、回旋镖等）会在最后一次挥动 5 秒后自动收起，德库树叶在 3 秒后收起；当“道具按键”为“点按”时，关闭望远镜和写生盒视角以及按 B 退出瞄准也会自动收起，同时隐藏 A 的“收起”提示。关闭：道具保持在林克手中（瞄准时按 B 仅返回），由 A 收起，与原版一致。默认在“道具按键：点按”时开启，“按住”时关闭</string>
+    <string name="touch_shoot">射击</string>
+    <string name="touch_throw">投掷</string>
+    <!-- Mods: songs sung into the microphone (SongListener) -->
+    <string name="opt_sing_songs">麦克风吟唱乐曲（实验性）</string>
+    <string name="opt_sing_songs_hint">当林克手持风之杖时，对着麦克风唱出、哼出或吹口哨吹出任意已学会的乐曲，林克便会演奏它。声音仅作实时分析，绝不录音</string>
+    <string name="opt_sing_button">麦克风按键</string>
+    <string name="opt_sing_button_hint">吟唱时按住左下角的麦克风按键（或手柄的 L 键），松开后立即演奏乐曲。下方开关用于选择拍号（3/4、4/4、6/4）：按住按键期间，林克会按节拍器每拍指挥您唱出的音符。关闭：麦克风自动监听，短暂暂停即结束一首乐曲</string>
+    <string name="opt_song_list_play">乐曲列表中的播放按钮</string>
+    <string name="opt_song_list_play_hint">手持风之杖时按 + 查看已学会的乐曲：每首曲目旁都会显示播放按钮，点击即可直接演奏，无需手动指挥</string>
+    <string name="opt_song_scene_play">乐曲剧情中的播放按钮</string>
+    <string name="opt_song_scene_play_hint">当剧情需要演奏特定乐曲时（如在石碑前或贤者处学习乐曲），对话框上会显示播放按钮，无论是否学会均可直接演奏</string>
+    <string name="song_not_learned">%1$s：尚未学会</string>
+    <string name="song_practice_title">练习</string>
+    <string name="song_practice_go">按住麦克风按键并开始吟唱</string>
+    <string name="song_count_hum">先哼出您的基准音</string>
+    <string name="song_count_breathe">吸气，准备吟唱！</string>
+    <string name="song_practice_none">未检测到乐曲，请再试一次！</string>
+    <string name="song_wrong_time">%1$s：请用 %2$s 拍吟唱！</string>
+    <string name="sing_songs_no_mic">缺少麦克风权限，无法听取乐曲。您可以在应用的系统设置中授予该权限。</string>
+
+    <!-- Game > Randomizer (OptionsMenu.randoPage, MainActivity.runRandomizer) -->
+    <string name="rando_title">随机化器</string>
+    <string name="rando_hint">将道具重新分布的新游戏（TWWHD Randomizer）</string>
+    <string name="rando_on_now">已开启</string>
+    <string name="rando_about">随机化器（SuperDude88 等人制作的 TWWHD Randomizer 1.2.0）会基于您的游戏生成一局新游戏：所有道具的位置重新打乱，大海从一开始即全面开放，并跳过大部分过场动画。其逻辑保证每局游戏都可通关。随机模式拥有独立的游戏存档与即时存档，不影响原版游戏。</string>
+    <string name="rando_need_usa">随机化器无法使用这些游戏文件：未知的游戏版本。</string>
+    <string name="rando_keep_plain">保留原版游戏代码</string>
+    <string name="rando_keep_plain_hint">开启后在随机模式与原版游戏之间切换无需重新编译。额外占用约 60 MB 空间（当前已编译代码共：%1$d MB）。</string>
+    <string name="rando_made">种子哈希 %1$s（种子 %2$s）：游戏标题画面也会显示相同词组。含存档与即时存档共占：%3$d MB。</string>
+    <string name="rando_spoiler">剧透日志</string>
+    <string name="rando_spoiler_hint">记录每件道具的位置。仅在卡关时查看！</string>
+    <string name="rando_spoiler_none">无法读取剧透日志。</string>
+    <string name="rando_spoiler_about">种子哈希 %1$s。以下内容包含所有物品的位置，请仅在卡关时查看。</string>
+    <string name="rando_spoiler_map">地图</string>
+    <string name="rando_spoiler_map_hint">在海图与迷宫中标出每件道具的位置</string>
+    <string name="rando_spoiler_way">通关路线</string>
+    <string name="rando_spoiler_way_hint">获取关键道具的先后顺序</string>
+    <string name="rando_spoiler_way_about">每一步仅需前几步获得的道具（以及初始道具）。</string>
+    <string name="rando_spoiler_start">初始持有</string>
+    <string name="rando_spoiler_step">第 %1$d 步</string>
+    <string name="rando_spoiler_all">全部物品位置</string>
+    <string name="rando_spoiler_all_hint">按岛屿和迷宫列出每处的道具</string>
+    <string name="rando_spoiler_important">仅关键道具</string>
+    <string name="rando_spoiler_important_hint">通关路线上的道具；其余为卢比及其他小物品</string>
+    <string name="rando_spoiler_charts">海图指向位置</string>
+    <string name="rando_spoiler_hints">提示</string>
+    <string name="rando_spoiler_entrances">出入口</string>
+    <string name="rando_spoiler_text">完整文本日志</string>
+    <string name="rando_spoiler_text_hint">随机化器生成的完整日志，可供阅读或分享</string>
+    <string name="rando_spoiler_show">显示</string>
+    <string name="rando_spoiler_elsewhere">无固定位置（信件、大海）</string>
+<string-array name="rando_spoiler_groups">
+        <item>重要物品</item>
+        <item>全部</item>
+        <item>心之容器与碎片</item>
+        <item>海图</item>
+        <item>迷宫物品</item>
+    </string-array>
+    <string name="rando_settings">下次游戏的设置</string>
+    <string name="rando_preset">使用预设</string>
+    <string name="rando_preset_hint">新手、标准或全部随机</string>
+    <string name="rando_preset_ask">预设将替换下方的所有设置（包括种子名称）。\n\n新手：需要搜索的地点更少、开启提示、普通伤害。\n标准：随机化器的默认设置。\n全部：几乎所有地点都可能出现重要物品。</string>
+    <string name="rando_preset_beginner">新手</string>
+    <string name="rando_preset_standard">标准</string>
+    <string name="rando_preset_all">全部</string>
+    <string name="rando_places">包含重要物品的地点</string>
+    <string name="rando_places_hint">哪些类型的地点可以存放通关所需物品</string>
+    <string name="rando_places_about">关闭的地点只会包含卢比等次要物品，因此你无需去搜索这些地方。</string>
+    <string name="rando_progress_dungeons_hint">竞速模式：只有必须通关的迷宫才会包含重要物品</string>
+    <string name="rando_dungeons">迷宫与钥匙</string>
+    <string name="rando_dungeons_hint">钥匙、地图与指南针的分布位置</string>
+    <string name="rando_small_keys">小钥匙</string>
+    <string name="rando_big_keys">大钥匙</string>
+    <string name="rando_maps">迷宫地图与指南针</string>
+    <string name="rando_required">需通关的迷宫数量</string>
+    <string name="rando_required_hint">用于竞速模式（地点）：前往加农魔塔前需要完成多少座迷宫</string>
+    <string name="rando_entrances">出入口</string>
+    <string name="rando_entrances_hint">通往其他地点的门与洞窟</string>
+    <string name="rando_entrances_about">随机化的出入口会通往其他迷宫、洞窟或房间。这会大幅增加探路难度。</string>
+    <string name="rando_caves">洞窟入口</string>
+    <string name="rando_hints">提示</string>
+    <string name="rando_hints_hint">谁来告诉你物品在哪里</string>
+    <string name="rando_start">开局与难度</string>
+    <string name="rando_start_hint">初始心数、剑、所受伤害</string>
+    <string name="rando_start_hearts">初始心之容器</string>
+    <string name="rando_start_pieces">初始心之碎片</string>
+    <string name="rando_no_swords">无剑模式</string>
+    <string name="rando_no_swords_hint">林克永远不会获得剑（仅适合资深玩家）</string>
+    <string name="rando_damage">所受伤害</string>
+    <string name="rando_damage_hint">× 2 为随机化器标准，× 1 为原版游戏设定</string>
+    <string name="rando_convenience">便利功能</string>
+    <string name="rando_convenience_hint">快速对话、开局完整海图等</string>
+    <string name="rando_seed">种子</string>
+    <string name="rando_seed_hint">相同的种子与设置会生成相同的游戏</string>
+    <string name="rando_permalink">永久链接</string>
+    <string name="rando_permalink_hint">将所有设置和种子合并为一段文本：可用于分享，或粘贴来自 PC 随机化器的链接</string>
+    <string name="rando_permalink_paste">粘贴链接</string>
+    <string name="rando_share">分享</string>
+    <string name="rando_defaults">恢复标准设置</string>
+    <string name="rando_defaults_hint">随机化器的默认设置并生成新种子</string>
+    <string name="rando_pending">下次启动时将生成新的游戏。</string>
+    <string name="rando_make">生成新的随机化游戏</string>
+    <string name="rando_make_ask">应用将重启并使用这些设置生成新游戏（耗时几秒），随后重新编译游戏代码（首个随机化游戏会完整编译，耗时与首次启动相当；之后仅编译变动部分）并启动新游戏。\n\n你已有的游戏均会保留，各自拥有独立存档；每次启动时应用会询问要玩哪一个。每个随机化游戏约占用 500 MB 空间。</string>
+    <string name="rando_make_go">开始生成</string>
+    <string name="rando_make_same">%1$s 已使用相同的设置和种子生成过：这会生成完全相同的游戏。要换一个新种子生成吗？</string>
+    <string name="rando_make_new_seed">换新种子并生成</string>
+    <string name="rando_games">你的游戏</string>
+    <string name="rando_games_about">每次启动时应用会询问要玩哪一个。每个随机化游戏都有自己的存档和即时存档。</string>
+    <string name="rando_pick_title">你想玩哪一个游戏？</string>
+    <string name="rando_pick_plain">原版游戏</string>
+    <string name="rando_playing_now">正在游玩</string>
+    <string name="rando_game_name">随机化 %1$d：%2$s</string>
+    <string name="rando_game_name_nohash">随机化 %1$d</string>
+    <string name="rando_playing_this">你正在游玩此游戏。</string>
+    <string name="rando_play_this">游玩此游戏</string>
+    <string name="rando_delete">删除此游戏</string>
+    <string name="rando_delete_ask">此随机化游戏将被删除。原版游戏及其他随机化游戏会保留。</string>
+    <string name="rando_delete_ask_progress">此随机化游戏及其存档和即时存档将被删除。原版游戏及其他随机化游戏会保留。</string>
+    <string name="rando_delete_playing">你正在游玩此游戏：它及其存档和即时存档将被删除，随后应用将重启并进入原版游戏。</string>
+    <string name="rando_delete_go">删除</string>
+    <string name="rando_look">林克配色</string>
+    <string name="rando_look_hint">自定义衣服、头发和眼睛颜色，或开局穿着日常服</string>
+    <string name="rando_look_about">这些配色将应用到下一个生成的随机化游戏中。已生成的游戏可在其页面选择“用林克配色重新生成”来应用：游戏内容、存档和即时存档都会保持不变。</string>
+    <string name="rando_casual">日常服</string>
+    <string name="rando_casual_hint">新存档开局穿着林克的日常服而非勇者绿衣（此处配色将应用于日常服）</string>
+    <string name="rando_look_preset">配色方案</string>
+    <string name="rando_look_default">游戏默认配色</string>
+    <string name="rando_look_own">自定义配色</string>
+    <string name="rando_look_random">随机和谐配色</string>
+    <string name="rando_look_chaotic">每项完全随机</string>
+    <string name="rando_look_reset">恢复游戏默认配色</string>
+    <string name="rando_color_hue">色相</string>
+    <string name="rando_color_sat">饱和度</string>
+    <string name="rando_color_value">亮度</string>
+    <string name="rando_color_random">随机色相</string>
+    <string name="rando_color_default">默认颜色</string>
+    <string name="look_hint">更改游戏中林克的衣服、头发和眼睛颜色（随机化游戏有各自独立的配色）</string>
+    <string name="look_on">使用这些配色</string>
+    <string name="look_on_hint">仅作用于原版游戏的当前存档；随机化游戏保留其生成时的配色</string>
+    <string name="look_on_short">开启</string>
+    <string name="look_model_note">存档 %1$d 正在使用玩家模型 %2$s，它会保留自己的配色，因此无法为其设置林克配色。如需为此存档更改林克配色，请在 模组 > 模组包 > GameCube 玩家模型 中选择“林克（无）”。</string>
+    <string name="look_about">林克先穿岛屿日常服，之后换上勇者服：两套衣服各有独立配色。除非开启“独立肤色、嘴部和眼睛”，否则两套衣服共用肤色、嘴部和眼睛颜色。</string>
+    <string name="look_clothes">服装</string>
+    <string name="look_clothes_hint">当前显示并修改哪套服装的配色</string>
+    <string name="look_clothes_hero">勇者服</string>
+    <string name="look_clothes_casual">岛屿日常服</string>
+    <string name="look_making">正在为林克着色…</string>
+    <string name="look_separate">独立肤色、嘴部和眼睛</string>
+    <string name="look_separate_hint">关闭：两套服装共用一套颜色。开启：每套服装独立设置，随服装切换而变化</string>
+    <string name="look_shared_hint">两套服装相同（开启“独立肤色、嘴部和眼睛”后可分别设置）</string>
+    <string name="look_file">存档</string>
+    <string name="look_file_n">存档 %1$d</string>
+    <string name="look_file_hint">每个存档都有独立配色；修改后立即在游戏中生效</string>
+    <string name="look_rando_note">当前正在游玩随机化游戏：它使用自己的配色。这里的设置仅在原版游戏中显示。</string>
+    <string name="loot_title">战利品剑</string>
+    <string name="loot_hint">让林克手持在线任务赢得的剑，按存档独立设置</string>
+    <string name="loot_file_hint">选择要设置剑的存档</string>
+    <string name="loot_about">每个存档可装备一把战利品剑来替换林克的大师之剑，改变手持与剑鞘外观及攻击力。随时可切回原版剑。首次使用时直接从你的游戏文件生成，无需重启。</string>
+    <string name="loot_game_sword">原版剑</string>
+    <string name="loot_strength">攻击力：%1$d %%</string>
+    <string name="loot_colour">颜色</string>
+    <string name="loot_colour_hint">不同颜色会提升剑的攻击力</string>
+    <string name="loot_tier_0">原始颜色</string>
+    <string name="loot_tier_1">绿色</string>
+    <string name="loot_tier_2">蓝色</string>
+    <string name="loot_tier_3">紫色</string>
+    <string name="loot_tier_4">金色</string>
+    <string name="loot_tier_5">彩虹</string>
+    <string name="loot_sword_baton">风之杖</string>
+    <string name="loot_sword_leaf">德库叶</string>
+    <string name="loot_sword_hammer">骷髅锤</string>
+    <string name="loot_sword_knife">菜刀</string>
+    <string name="loot_sword_smallknife">小刀</string>
+    <string name="loot_sword_ladle">汤勺</string>
+    <string name="loot_sword_pot">奶奶的锅</string>
+    <string name="loot_sword_orcaspear">虎鲸大叔的长矛</string>
+    <string name="loot_sword_sign">路标</string>
+    <string name="loot_sword_seagull">海鸥</string>
+    <string name="loot_sword_boko">波克木棒</string>
+    <string name="loot_sword_machete">弯刀</string>
+    <string name="loot_sword_spear">莫力布林长矛</string>
+    <string name="loot_sword_mace">骷髅战士流星锤</string>
+    <string name="loot_sword_darknut">铁甲骑士之剑</string>
+    <string name="loot_sword_ganondorf">加农多夫之剑</string>
+    <string name="loot_found">已发现物品</string>
+    <string name="loot_found_hint">游戏中其他所有可手持的物品：%1$d 件</string>
+    <string name="loot_shield_title">战利品盾</string>
+    <string name="loot_shield_hint">让林克装备在线任务赢得的盾，按存档独立设置</string>
+    <string name="loot_shield_file_hint">选择要设置盾的存档</string>
+    <string name="loot_shield_about">每个存档可装备一面战利品盾来替换林克的盾（勇者之盾或镜盾），改变手臂上的外观。随时可切回原版盾。首次使用时直接从你的游戏文件生成，无需重启。</string>
+    <string name="loot_game_shield">原版盾</string>
+    <string name="loot_shield_colour_hint">盾牌颜色</string>
+    <string name="loot_shield_darknut">铁甲骑士之盾</string>
+    <string name="loot_shield_plate">奶奶的盘子</string>
+    <string name="loot_shield_helm">船舵</string>
+    <string name="loot_shield_bucket">水桶</string>
+    <string name="loot_helmet_title">战利品头盔</string>
+    <string name="loot_helmet_hint">让林克佩戴在线任务赢得的头盔、面具或帽子，按存档独立设置</string>
+    <string name="loot_helmet_file_hint">选择要设置头盔的存档</string>
+    <string name="loot_helmet_about">每个存档可佩戴一件战利品头盔，改变头部外观并减少每次受击伤害。全覆式头盔和帽子会替换林克的帽子。</string>
+    <string name="loot_helmet_colour_hint">不同颜色提供更高防御力</string>
+    <string name="loot_chest_title">战利品护甲</string>
+    <string name="loot_chest_hint">让林克穿戴在线任务赢得的护甲，按存档独立设置</string>
+    <string name="loot_chest_file_hint">选择要设置护甲的存档</string>
+    <string name="loot_chest_about">每个存档可穿戴一件战利品护甲，改变胸部外观并减少每次受击伤害。装备力量手镯时会将其替换。</string>
+    <string name="loot_chest_colour_hint">不同颜色提供更高防御力</string>
+    <string name="loot_no_armor">无</string>
+    <string name="loot_defence">防御力：%1$d %%</string>
+    <string name="loot_helmet_darknut">铁甲骑士头盔</string>
+    <string name="loot_helmet_darknut2">羽饰铁甲骑士头盔</string>
+    <string name="loot_helmet_stalfos">骷髅战士头盔</string>
+    <string name="loot_helmet_wizzrobe">魔法师面具</string>
+    <string name="loot_helmet_pointed">尖顶帽</string>
+    <string name="loot_helmet_wide1">宽檐帽</string>
+    <string name="loot_helmet_wide2">宽檐帽 II</string>
+    <string name="loot_helmet_wide3">宽檐帽 III</string>
+    <string name="loot_chest_darknut">铁甲骑士胸甲</string>
+    <string name="loot_outfit_title">战利品套装</string>
+    <string name="loot_outfit_hint">让林克穿戴在线任务赢得的整套服装，按存档独立设置</string>
+    <string name="loot_outfit_file_hint">选择要设置套装的存档</string>
+    <string name="loot_outfit_about">每个存档可穿戴一套战利品服装，改变全身外观并减少每次受击伤害。林克使用自定义玩家模型时套装会自动关闭。</string>
+    <string name="loot_outfit_ganon">加农多夫长袍</string>
+    <string name="loot_outfit_darknut">铁甲骑士全身甲</string>
+    <string name="loot_outfit_small">林克体型</string>
+    <string name="loot_outfit_small_hint">将此角色保持为林克的身高与比例，减少过门、天花板与攀爬时的异常</string>
+    <string name="loot_comment_hint">哪里需要修正？（可选）</string>
+    <string name="loot_tag_feet">脚部</string>
+    <string name="loot_tag_arms">手臂</string>
+    <string name="loot_tag_hands">手部</string>
+    <string name="loot_tag_head">头部</string>
+    <string name="loot_tag_eyes">眼睛</string>
+    <string name="loot_tag_body">身体</string>
+    <string name="loot_tag_size">尺寸</string>
+    <string name="loot_tag_colour">颜色</string>
+    <string name="loot_test">游戏内切换面板</string>
+    <string name="loot_test_hint">在游戏画面上方显示面板，用于浏览当前游玩存档已发现的物品</string>
+    <string name="loot_test_no_file">请先加载一个存档</string>
+    <string name="loot_menu_tab">战利品</string>
+    <string name="loot_menu_weapons">武器</string>
+    <string name="loot_menu_gear">防具</string>
+    <string name="loot_menu_sword">剑</string>
+    <string name="loot_menu_shield">盾</string>
+    <string name="loot_cat_other">其他</string>
+    <string name="loot_menu_head">头部</string>
+    <string name="loot_menu_chest">胸部</string>
+    <string name="loot_menu_outfit">套装</string>
+    <string name="loot_menu_empty">尚未收集任何物品</string>
+    <string name="loot_menu_all">全部（测试）</string>
+    <string name="loot_tab">+ 菜单中的战利品标签页</string>
+    <string name="loot_tab_hint">在游戏原有菜单旁新增标签页，显示此存档已收集的战利品。关闭：保持游戏原有菜单</string>
+    <string name="loot_rarity_0">普通</string>
+    <string name="loot_rarity_1">精良</string>
+    <string name="loot_rarity_2">稀有</string>
+    <string name="loot_rarity_3">传说</string>
+    <string name="loot_got">获得：%1$s（%2$s）</string>
+    <string name="loot_broke">%1$s 损坏了！</string>
+    <string name="loot_broken_tag">%1$s（已损坏）</string>
+    <string name="loot_repair">修理</string>
+    <string name="loot_repair_q">花费 %1$d 卢比修理它吗？</string>
+    <string name="loot_repair_no">你需要 %1$d 卢比才能修理它。</string>
+    <string name="loot_world">世界中的战利品</string>
+    <string name="loot_world_hint">击败敌人可能掉落战利品，各地也会出现装有稀有战利品的宝箱。关闭：恢复原版游戏</string>
+    <string name="loot_hits">%1$d / %2$d 次耐久</string>
+    <string name="loot_no_wear">不会磨损</string>
+    <string name="loot_acts">等效于：%1$s</string>
+    <string name="loot_pick_button">按键拾取战利品</string>
+    <string name="loot_pick_button_hint">关闭：走过即可拾取。开启：站在旁边按 A，或点击其图标拾取</string>
+    <string name="loot_pick_prompt">A：拾取</string>
+    <string name="loot_gone">损坏的战利品永久消失</string>
+    <string name="loot_gone_hint">关闭：损坏的物品会留在收藏中，可花卢比修理。开启：损坏后直接丢失</string>
+    <string name="loot_t_chest">此处放宝箱</string>
+    <string name="loot_t_drop">此处放掉落物</string>
+    <string name="loot_t_enemy">此处放敌人</string>
+    <string name="loot_v_good">良好</string>
+    <string name="loot_v_refine">需要微调</string>
+    <string name="loot_v_bad">不佳</string>
+    <string name="loot_auto">自动</string>
+    <string name="loot_unrated">仅未评价</string>
+    <string name="loot_all_rated">全部已评价</string>
+    <string name="loot_sword_pgsword">幻影加农之剑</string>
+    <string name="names_title">存档名称</string>
+    <string name="names_hint">为游玩中的存档更换名称，最多 16 个字符</string>
+    <string name="names_file_hint">当前显示并修改哪个存档的名称</string>
+    <string name="names_about">游戏会立即使用新名称；请在游戏内保存以保留更改。最多 %1$d 个字符：游戏本身只在存档中保留前 %2$d 个字符并在存档选择界面显示。本应用会记住剩余部分，并在游玩该存档时还原完整名称。名称较长时，对话框会提前换行。</string>
+    <string name="names_no_game">名称来自游戏内：请先启动游戏（并加载一个存档）再修改。</string>
+    <string name="names_name">名称</string>
+    <string name="names_name_hint">点击修改</string>
+    <string name="names_bad_char">游戏字库中没有字符“%1$s”，请改用其他字符。</string>
+    <string name="rando_remake">用林克配色重新生成</string>
+    <string name="rando_remake_ask">重启时，此游戏将使用“随机化 > 林克配色”中的颜色重新生成。其他所有内容均保持不变：相同的物品位置、存档和即时存档。</string>
+    <string name="rando_remake_go">重新生成</string>
+    <string name="rando_remake_pending">%1$s 将在下次启动时使用林克配色重新生成。</string>
+    <string-array name="rando_color_names">
+        <item>头发</item>
+        <item>肤色</item>
+        <item>嘴部</item>
+        <item>眼睛</item>
+        <item>眼白</item>
+        <item>外衣</item>
+        <item>内衬</item>
+        <item>裤子</item>
+        <item>靴子</item>
+        <item>腰带</item>
+        <item>腰带扣</item>
+        <item>衬衫</item>
+        <item>衬衫纹章</item>
+        <item>护腕</item>
+        <item>鞋子</item>
+        <item>鞋底</item>
+    </string-array>
+    <string name="rando_running">正在生成随机化游戏…</string>
+    <string name="rando_failed">随机化器无法生成游戏：\n\n%1$s</string>
+    <string name="rando_play_plain">游玩原版游戏</string>
+    <string name="rando_no_map">随机化游戏中已关闭物品分布图：该地图仅显示原版游戏的物品位置。</string>
+
+    <string-array name="rando_progress_names">
+        <item>迷宫</item>
+        <item>大妖精</item>
+        <item>解谜洞窟</item>
+        <item>战斗洞窟</item>
+        <item>短支线任务</item>
+        <item>长支线任务</item>
+        <item>战利品交易</item>
+        <item>小游戏</item>
+        <item>免费赠礼</item>
+        <item>邮件</item>
+        <item>海上平台与木筏</item>
+        <item>潜水艇</item>
+        <item>眼礁宝箱</item>
+        <item>大章鱼与炮艇</item>
+        <item>三角力量海图</item>
+        <item>宝藏海图</item>
+        <item>高价商店物品</item>
+        <item>其他地点</item>
+        <item>汀格尔宝箱</item>
+        <item>轰隆隆海战</item>
+        <item>蛮荒迷宫</item>
+        <item>岛屿谜题</item>
+        <item>迷宫隐藏点</item>
+        <item>冷门地点</item>
+    </string-array>
+    <string-array name="rando_progress_dungeons">
+        <item>关闭</item>
+        <item>开启</item>
+        <item>竞速模式</item>
+    </string-array>
+    <string-array name="rando_placement">
+        <item>原版位置</item>
+        <item>所属迷宫内</item>
+        <item>任意迷宫内</item>
+        <item>迷宫之外</item>
+        <item>任意位置</item>
+    </string-array>
+    <string-array name="rando_caves">
+        <item>保持原样</item>
+        <item>洞窟随机</item>
+        <item>洞窟与妖精泉随机</item>
+    </string-array>
+    <string-array name="rando_entrance_names">
+        <item>迷宫入口随机</item>
+        <item>Boss 门随机</item>
+        <item>小 Boss 门随机</item>
+        <item>普通门随机</item>
+        <item>其他入口随机</item>
+        <item>将迷宫与其他入口混合</item>
+        <item>将 Boss 门与其他入口混合</item>
+        <item>将小 Boss 门与其他入口混合</item>
+        <item>将洞窟与其他入口混合</item>
+        <item>将普通门与其他入口混合</item>
+        <item>将其他入口混合</item>
+        <item>单向入口（返回路径不同）</item>
+        <item>随机初始岛屿</item>
+    </string-array>
+    <string-array name="rando_hint_names">
+        <item>吼吼族提供提示</item>
+        <item>吼吼族提示三角力量碎片</item>
+        <item>红狮王提供提示</item>
+        <item>红狮王提示剑的位置</item>
+        <item>顺风岛提示弓的位置</item>
+        <item>更清晰的提示</item>
+        <item>为必经重要地点提供提示</item>
+        <item>提示中说明物品重要程度</item>
+    </string-array>
+    <string-array name="rando_hint_count_names">
+        <item>路线提示</item>
+        <item>空地提示</item>
+        <item>物品提示</item>
+        <item>地点提示</item>
+    </string-array>
+    <string-array name="rando_convenience_names">
+        <item>瞬间显示文本</item>
+        <item>开局拥有完整海图</item>
+        <item>静音疾风帆</item>
+        <item>跳过加农魔塔的 Boss 重战</item>
+        <item>迷宫之间相互传送</item>
+        <item>固定概率（降低运气成分）</item>
+        <item>海上罗盘左右镜像</item>
+        <item>关闭音乐</item>
+        <item>海图随机</item>
+        <item>宝箱外观显示物品类型</item>
+    </string-array>
+    <!-- Android TV (MainActivity.isTv): the setup with the remote, files without a file chooser -->
+    <string name="tv_setup_text">在电视上：请使用游戏手柄（蓝牙或 USB）游玩；遥控器可用于操作菜单。如果此电视没有文件选择器，请将文件复制到此文件夹（通过 adb push 或有权限的文件管理器），然后选择“使用应用文件夹中的文件”：\n%1$s</string>
+    <string name="tv_import_button">使用应用文件夹中的文件</string>
+    <string name="tv_import_title">应用文件夹中的文件</string>
+    <string name="tv_import_empty">文件夹为空。请将你的光盘镜像及两个密钥，或 Cemu 归档文件（.wua）复制到：\n%1$s\n\n例如从电脑执行：adb push MyGame.wua %1$s/</string>
+    <string name="tv_no_chooser_title">没有文件选择器</string>
+    <string name="tv_no_chooser">此设备没有可供应用使用的文件选择器（电视设备常见）。请安装支持文件选择的文件管理器，或通过 adb push 将文件复制到此文件夹：\n%1$s</string>
+    <!-- a phone as the TV's GamePad (PadHost, PadActivity) -->
+    <string name="pad_title">手机作为 GamePad</string>
+    <string name="opt_page_devices">其他设备</string>
+    <string name="opt_page_devices_hint">同一 Wi-Fi 下的手机、平板与电视协同：一台运行游戏，其他作为 GamePad 或屏幕</string>
+    <string name="devices_note">一台设备运行游戏，其他设备在同一 Wi-Fi 下加入。\n\n本机运行游戏、在电视或平板上显示画面：开启下方的“允许其他设备加入本机”。然后在电视或平板上选择：游戏 > 其他设备 > 作为其他设备的屏幕。\n\n电视运行游戏、本机作为 GamePad：选择“在其他屏幕上玩”。\n\n没有游戏文件的设备可直接加入：长按应用图标（GamePad 或屏幕），或点击其设置界面的对应按钮。</string>
+    <string name="devices_note_tv">一台设备运行游戏，其他设备在同一 Wi-Fi 下加入。\n\n本机运行游戏、手机或平板作为 GamePad：保持“允许其他设备加入本机”开启。在手机上选择：游戏 > 其他设备 > 在其他屏幕上玩，或长按应用图标 > GamePad。\n\n手机运行游戏、本电视作为屏幕：在手机上开启 游戏 > 其他设备 > “允许其他设备加入本机”，然后在此处选择“作为其他设备的屏幕”。</string>
+    <string name="opt_pad_host">允许其他设备加入本机</string>
+    <string name="opt_pad_host_hint">本机运行游戏：同一 Wi-Fi 下装有本应用的手机、平板和电视可发现本机并成为其 GamePad 或屏幕。电视上默认开启。</string>
+    <string name="opt_pad_play">在其他屏幕上玩</string>
+    <string name="opt_pad_play_hint">本机成为同一网络中运行本应用的电视、手机或平板的 GamePad：对方显示主画面，本机显示 GamePad 画面，并同步你的存档。</string>
+    <string name="pad_become_text">本机游戏将关闭（与“退出”同样保存），随后搜索你网络中运行本应用的电视、手机和平板。</string>
+    <string name="pad_become">搜索</string>
+    <string name="pad_searching">正在搜索此网络中运行本应用的设备…</string>
+    <string name="pad_none_hint">请在另一台设备上打开本应用，开启 游戏 > 其他设备 > 允许其他设备加入本机，并确保两台设备在同一 Wi-Fi 下。</string>
+    <string name="pad_address">输入地址…</string>
+    <string name="pad_address_hint">若未能自动发现，请输入电视在局域网中的地址（例如 192.168.1.20）：</string>
+    <string name="pad_leave_search">停止搜索并返回开始界面吗？</string>
+    <string name="pad_keep_looking">继续搜索</string>
+    <string name="pad_back_to_game">返回游戏</string>
+    <string name="pad_connecting">正在连接到 %1$s…</string>
+    <string name="pad_failed">连接失败：%1$s</string>
+    <string name="pad_lost">与另一台设备的连接已断开。正在重试…</string>
+    <string name="pad_code_title">配对码</string>
+    <string name="pad_code_text">请输入另一台设备上显示的配对码：</string>
+    <string name="pad_code_wrong">配对码错误。请输入另一台设备上显示的配对码：</string>
+    <string name="pad_old_version">电视上的应用版本不同。请在两台设备上安装相同版本。</string>
+    <string name="pad_waiting">已连接到 %1$s。对方运行游戏后画面将自动出现。</string>
+    <string name="pad_send_game_title">%1$s 没有游戏文件</string>
+    <string name="pad_send_game_text">要将本机的游戏文件（%1$s）发送到 %2$s 吗？之后对方会准备游戏，这需要一些时间。</string>
+    <string name="pad_send">发送</string>
+    <string name="pad_no_game_here">本机也没有可发送的游戏文件。</string>
+    <string name="pad_sending">正在发送 %1$s：%2$d %%</string>
+    <string name="pad_send_failed">发送失败。</string>
+    <string name="pad_space_states">%1$s 仅剩 %2$s 可用存储空间：即时存档（%3$s）将保留在本机，其余数据会立即同步。清理对方空间后即可一并同步。</string>
+    <string name="pad_space_none">%1$s 仅剩 %2$s 可用存储空间，大约需要 %3$s：未发送任何文件。请清理对方存储空间后重新连接。</string>
+    <string name="pad_tv_preparing">%1$s 正在准备游戏。启动后画面将立即出现。</string>
+    <string name="pad_saves_restart">你的存档已同步到 %1$s：对方正在使用这些存档重启…</string>
+    <string name="pad_end_saving">正在同步回存档…</string>
+    <string name="pad_touch_buttons">触控按键</string>
+    <string name="pad_saves_to">携带我的存档</string>
+    <string name="pad_saves_back">离开时带回存档</string>
+    <string name="pad_other_tv">另一台设备</string>
+    <string name="pad_end">结束</string>
+    <string name="pad_what_game">游戏文件</string>
+    <string name="pad_what_saves">存档</string>
+    <string name="pad_tv_code">%1$s 请求成为 GamePad。请在该设备上输入此配对码：%2$s</string>
+    <string name="pad_tv_joined">%1$s 已成为 GamePad。</string>
+    <string name="pad_tv_left">%1$s 已断开 GamePad 连接。</string>
+    <string name="pad_tv_receiving">正在从 %2$s 接收 %1$s：%3$d %%</string>
+    <string name="pad_tv_game_failed">无法放置游戏文件。</string>
+    <string name="pad_tv_restart">已收到手机的存档：游戏即将重启。</string>
+    <string name="pad_picture">GamePad 画面</string>
+    <string name="pad_picture_text">另一台设备发送 GamePad 画面的尺寸（当前：%1$s）。越大越清晰，但对两台设备和网络的要求也越高。无：本机仅作手柄使用；另一台设备保留 GamePad 画面（按 + 在对方显示），不传输画面。</string>
+    <string name="pad_picture_none">无（仅作手柄）</string>
+    <string name="pad_picture_drawn">本机绘制</string>
+    <string name="pad_picture_drawn_video">本机绘制，游戏原生界面以视频传输</string>
+    <string name="pad_screen_items">物品</string>
+    <string name="pad_screen_collection">收集</string>
+    <string name="pad_screen_wait">对方开始游戏后，物品将显示在这里。</string>
+    <string name="pad_screen_options">选项</string>
+    <string name="pad_screen_map">地图</string>
+    <string name="pad_screen_save">保存</string>
+    <string name="pad_screen_options_button">选项</string>
+    <string name="pad_screen_back">返回</string>
+    <string name="pad_screen_collection_hint">当前冒险进度：%1$d%%。点击图标查看名称。</string>
+    <string name="pad_picture_on_tv">GamePad 画面保留在电视上：按 + 可在电视上显示。</string>
+    <string name="pad_other_release">另一台设备运行的是 %1$s 版本，本机是 %2$s 版本。游戏存档仍会一并同步（自动适配另一版本）；即时存档无法跨版本使用，因此会留在原处。</string>
+    <string name="pad_screen_title">作为其他设备的屏幕</string>
+    <string name="pad_screen_become_text">本机游戏将关闭（与“退出”同样保存），并搜索你网络中运行本应用的设备以作为其屏幕：本机显示游戏画面并播放声音，另一台设备运行游戏并显示 GamePad。</string>
+    <string name="pad_screen_picture">游戏画面</string>
+    <string name="pad_screen_picture_text">另一台设备发送游戏画面的尺寸（当前：%1$s）。越大越清晰，但对网络要求更高。</string>
+    <string name="opt_pad_screen">作为其他设备的屏幕</string>
+    <string name="opt_pad_screen_hint">本机显示同一网络中手机或平板的游戏画面（并播放声音）：由对方运行游戏、显示 GamePad 并充当手柄。适合性能较弱的大屏设备。</string>
+    <string name="pad_tv_screen_joined">%1$s 已成为显示屏幕。</string>
+    <string name="pad_sound_screen">本机播放声音</string>
+    <string name="pad_sound_pad">本机播放 GamePad 声音</string>
+    <string name="pad_delays">延迟：画面 %1$s ms，网络往返 %2$s ms，声音 %3$s ms</string>
+    <string name="shortcut_pad">GamePad</string>
+    <string name="shortcut_pad_long">作为其他设备的 GamePad</string>
+    <string name="shortcut_screen">屏幕</string>
+    <string name="shortcut_screen_long">作为其他设备的屏幕</string>
+    <string name="pad_console_options">主机选项</string>
+    <string name="pad_send_game_code_text">要将本机的游戏文件（%1$s）发送到 %2$s 吗？本机会先为其处理器准备好游戏代码（此处仅需几分钟），这样 %2$s 就能立即启动游戏，而无需自行编译（在对方设备上会耗时更久）。</string>
+    <string name="pad_preparing_code">正在为 %1$s 准备游戏代码：%2$d / %3$d</string>
+    <string name="pad_what_code">游戏代码</string>
+    <string name="tv_setup_screen">或者无需在本机放游戏文件：选择“作为其他设备的屏幕”。装有本应用和游戏的手机或平板将负责运行游戏并作为 GamePad；本电视仅显示画面和播放声音。</string>
+    <string name="drc_game_there">游戏画面在另一屏幕（投屏或线缆连接电视）</string>
+    <string name="pad_code_title_other">%1$s 正在准备游戏代码</string>
+    <string name="pad_code_offer">%1$s 正在自行准备适用于其处理器的游戏代码，在对方设备上可能耗时很久（电视盒子最长可达一小时）。本机只需几分钟即可编译完成并发送过去，随后 %1$s 即可启动游戏。要在本机准备吗？</string>
+    <string name="pad_code_prepare">在本机准备</string>
+    <string name="choice_text">现在想怎么玩？</string>
+    <string name="choice_here">在本机游玩</string>
+    <string name="choice_here_text">游戏在本机上运行。</string>
+    <string name="choice_pad">作为 GamePad</string>
+    <string name="choice_pad_text">由另一台设备运行游戏，本机作为其 GamePad。</string>
+    <string name="choice_screen">等待设备连接</string>
+    <string name="choice_screen_text">本机作为屏幕，显示连接过来的手机或平板的游戏画面。</string>
+    <string name="choice_later">每次启动都会显示此页面：可在 游戏 > 其他设备 > 启动时选择 中更改。</string>
+    <string name="pad_none_hint_screen">在装有游戏的手机或平板上选择：游戏 > 其他设备 > 在电视上显示，然后选择本机。或者在对方开启“允许其他设备加入本机”后由本机自动发现（需在同一 Wi-Fi 下）：会自动加入找到的第一台设备。</string>
+    <string name="receiver_close">关闭</string>
+    <string name="receiver_leave">停止搜索并关闭吗？</string>
+    <string name="search_splash">噗通！</string>
+    <string name="search_boom">轰隆！</string>
+    <string name="opt_start_choice">启动时选择</string>
+    <string name="opt_start_choice_hint">每次启动应用时先询问：在本机游玩、作为其他设备的 GamePad，或等待设备连接并作为其屏幕。</string>
+    <string name="pad_tv_code_screen">%1$s 请求成为本机的屏幕。请在该设备上输入此配对码：%2$s</string>
+    <string name="opt_pad_cast">在电视上显示</string>
+    <string name="opt_pad_cast_hint">选择一台正在等待成为屏幕的电视或平板（已打开屏幕端应用，或开启了“作为其他设备的屏幕”）：由它显示画面并播放声音，本机保持为 GamePad。无需输入配对码。</string>
+    <string name="pad_cast_looking">正在此 Wi-Fi 中搜索屏幕… 请在电视上打开屏幕端应用（或进入 游戏 > 其他设备 > 作为其他设备的屏幕）。</string>
+    <string name="pad_cast_pick">以下设备正在等待成为屏幕。点击一台即可连接本机。</string>
+    <string name="pad_cast_sent">正在请求 %1$s 成为屏幕…</string>
+    <string name="pad_cast_failed">%1$s 未响应。它的搜索页面是否仍处于打开状态？</string>
+
+    <!-- Online co-op (upstream's, issue #444; OptionsMenu onlinePage) -->
+    <string name="coop_title">在线联机</string>
+    <string name="coop_hint">通过服务器或直连与他人一起游玩，也支持与 PC 版联机</string>
+    <string name="coop_notice_title">在线游玩须知</string>
+    <string name="coop_notice_accept">接受</string>
+    <string name="coop_notice">隐私声明</string>
+    <string name="coop_on">在线合作</string>
+    <string name="coop_on_hint">开启后即保持连接，包括标题画面</string>
+    <string name="online_scope">联机范围</string>
+    <string name="online_scope_hint">此游戏的哪些部分会联网：关闭、整个游戏（从标题画面起，所有存档）或仅限选定的存档</string>
+    <string name="online_scope_off">关闭</string>
+    <string name="online_scope_whole">整个游戏</string>
+    <string name="online_scope_files">选定的存档</string>
+    <string name="online_file">存档 %1$d</string>
+    <string name="online_file_named">存档 %1$d · %2$s</string>
+    <string name="online_file_hint">仅在游玩此存档时联网；队伍进度也只会写入此存档</string>
+    <string name="online_settings_of">设置对象</string>
+    <string name="online_settings_of_hint">每个联机存档均可独立保存服务器、名称、外衣颜色等设置</string>
+    <string name="online_settings_playing">%1$s 的设置（正在游玩）</string>
+    <string name="online_no_files">请在上方选择要联网游玩的存档。</string>
+    <string name="online_waits_files">游玩以下存档时联网：%1$s。在标题画面及其他存档中保持离线。</string>
+    <string name="online_off_note">此游戏当前不会联网。请在上方选择，或游玩独立的在线游戏。</string>
+    <string name="online_game_this">%1$s 是一个独立的在线游戏：拥有专属存档和独立设置，全部用于联机。</string>
+    <string name="online_games">在线游戏</string>
+    <string name="online_games_hint">专为联机建立的独立游戏：拥有独立存档和即时存档，绝不与其他游戏混淆</string>
+    <string name="online_games_about">在线游戏是拥有独立存档与即时存档的原版游戏，全部用于联机。可在应用启动时或此处选择（应用将重启）。</string>
+    <string name="online_game_new">新建在线游戏</string>
+    <string name="online_game_new_name">在线游戏名称</string>
+    <string name="online_game_default_name">在线游戏 %1$d</string>
+    <string name="online_game_pick">%1$s（在线）</string>
+    <string name="online_game_play_now">立即游玩？应用将重启。</string>
+    <string name="online_game_play">立即游玩</string>
+    <string name="online_game_later">稍后</string>
+    <string name="online_game_play_this">游玩此游戏（重启）</string>
+    <string name="online_game_playing">正在游玩此游戏。</string>
+    <string name="online_game_rename">重命名</string>
+    <string name="online_game_delete">删除</string>
+    <string name="online_game_delete_ask">要删除 %1$s 及其存档、即时存档和设置吗？此操作无法撤销。</string>
+    <string name="online_game_back_plain">游玩原版游戏（重启）</string>
+    <string name="online_mark">在线</string>
+    <string name="online_mark_files">在线：存档 %1$s</string>
+    <string name="rando_online_next_hint">用于下一个生成的游戏：首次启动即联网（拥有独立联机设置）。联机存档可在“在线联机”页面选择。</string>
+    <string name="rando_online_game_hint">此随机化游戏是否联网（拥有独立联机设置）。游玩时可在“在线联机”页面选择联机存档。</string>
+    <string name="coop_way">连接方式</string>
+    <string name="coop_way_hint">服务器：可见附近所有玩家，通过好友代码组队。直连：最多 4 名玩家，由其中一人建房</string>
+    <string name="coop_way_server">通过服务器</string>
+    <string name="coop_way_host">本机建房</string>
+    <string name="coop_way_join">加入房主</string>
+    <string name="coop_server">服务器</string>
+    <string name="coop_server_hint">在线服务器地址，若端口不是 7777 请附加 :端口</string>
+    <string name="coop_saved_servers">已保存的服务器</string>
+    <string name="coop_saved_servers_hint">最近连接过的 10 个服务器</string>
+    <string name="coop_host_addr">房主地址</string>
+    <string name="coop_host_addr_hint">房主玩家的 IP 地址或域名，若端口不是 7777 请附加 :端口</string>
+    <string name="coop_port">端口</string>
+    <string name="coop_name">你的名称</string>
+    <string name="coop_name_hint">其他玩家看到的名称</string>
+    <string name="coop_tunic">外衣颜色</string>
+    <string name="coop_status">状态</string>
+    <string name="coop_friend_code">你的好友代码</string>
+    <string name="coop_friend_code_hint">点击复制。好友可通过此代码邀请你</string>
+    <string name="coop_copied">已复制好友代码</string>
+    <string name="coop_invite">邀请好友</string>
+    <string name="coop_invite_hint">输入对方的好友代码</string>
+    <string name="coop_invite_sent">已发送邀请</string>
+    <string name="coop_invitation">来自 %1$s 的邀请</string>
+    <string name="coop_join">加入</string>
+    <string name="coop_decline">拒绝</string>
+    <string name="coop_party">你的队伍（%1$d / %2$d）</string>
+    <string name="coop_go_to">传送前往</string>
+    <string name="coop_leave">离开队伍</string>
+    <string name="coop_nearby">附近的玩家</string>
+    <string name="coop_block">屏蔽</string>
+    <string name="coop_mute">静音</string>
+    <string name="coop_blocks">已屏蔽与静音</string>
+    <string name="coop_blocks_hint">取消屏蔽或静音</string>
+    <string name="coop_blocked">已屏蔽</string>
+    <string name="coop_muted">已静音</string>
+    <string name="coop_unblock">撤销</string>
+    <string name="coop_emotes">表情动作</string>
+    <string name="coop_emotes_hint">你的林克会在其他玩家的屏幕上做出动作</string>
+    <string name="coop_pvp">海上 PvP</string>
+    <string name="coop_pvp_hint">在服务器允许的海域，与同样开启此项的玩家对战</string>
+    <string name="coop_radar">雷达</string>
+    <string name="coop_radar_hint">在海上时，将远处的玩家以圆点显示在左下角</string>
+    <string name="coop_model_send">分享我的玩家模型</string>
+    <string name="coop_model_send_hint">同意接收的队友可通过网络获取你的 GameCube 玩家模型。模型为他人作品，请仅分享允许转发的内容</string>
+    <string name="coop_model_receive">接收其他玩家的模型</string>
+    <string name="coop_model_receive_hint">通过网络获取你本地没有的队友玩家模型（经由服务器传输需数分钟）</string>
+    <string name="coop_quests">每日任务</string>
+    <string name="coop_quests_hint">此服务器今日的任务：这里的每个人都相同，队友的协助也计入进度</string>
+    <string name="coop_quests_next">新任务刷新倒计时：%1$d 小时 %2$d 分钟</string>
+    <string name="coop_quests_done">已完成</string>
+    <string name="coop_quests_reward">%d 卢比</string>
+    <string name="coop_quests_none">此服务器没有任务</string>
+    <string name="coop_wave">立即召唤怪物</string>
+    <string name="coop_wave_hint">在林克周围生成一波波克布林、莫力布林、丘丘和蝙蝠，对附近所有玩家可见（包括原本无怪物的地区，如初始岛）</string>
+    <string name="coop_siege">活动：初始岛围城</string>
+    <string name="coop_siege_hint">站在奶奶家门口开启：4 波怪物将向奶奶家进军，在它们抵达前阻止它们（房屋拥有 10 颗心）</string>
+    <string name="coop_shipraid">活动：海上劫掠者</string>
+    <string name="coop_shipraid_hint">站在奶奶家门口开启：一艘海盗船在海滩外下锚，船员分 4 波突袭奶奶家。只要有一人闯入，奶奶就会被掳走</string>
+    <string name="coop_quests_world">服务器活动：全员协作</string>
+    <string name="coop_quests_events">活动</string>
+    <string name="coop_quests_daily">今日</string>
+    <string name="coop_quests_world_hint">%1$s · 每位参与者奖励 %2$d 卢比 · 你的贡献：%3$d · 剩余时间：%4$s</string>
+    <string name="coop_raid">突袭：更多怪物</string>
+    <string name="coop_raid_hint">房间内的每只普通怪物都会多出同类同伴。以房主的设置为准。</string>
+    <string name="coop_raid_party">按队伍人数</string>
+    <string name="coop_model_in">正在从 %2$s 接收 %1$s：%3$s %%</string>
+    <string name="coop_model_out">正在向 %2$s 发送 %1$s：%3$s %%</string>
+    <string name="coop_together">共同冒险</string>
+    <string name="coop_together_hint">加入房主时在房主的世界中游玩。你自己的存档会停用，房主离开时你将返回标题画面</string>
+    <string name="coop_strangers">队伍外的玩家</string>
+    <string name="coop_strangers_hint">服务器上其他玩家的显示方式。队友始终为实体显示</string>
+    <string name="coop_strangers_solid">与普通林克相同</string>
+    <string name="coop_strangers_see">半透明</string>
+    <string name="coop_switches_lead">队伍开关（你是队长：由你设置）</string>
+    <string name="coop_switches_member">队伍开关（由队长设置）</string>
+    <string name="coop_switch_progress">共享进度</string>
+    <string name="coop_switch_progress_hint">任意一名玩家获得的剧情、宝箱、物品和地图，其他人也会同步获得</string>
+    <string name="coop_switch_rupees">共享卢比</string>
+    <string name="coop_switch_rupees_hint">一名玩家获得的卢比会同步给所有人</string>
+    <string name="coop_switch_ff">友军伤害</string>
+    <string name="coop_switch_ff_hint">剑和弓箭会伤害队友（但不会扣掉其最后四分之一颗心）</string>
+    <string name="coop_switch_together">共同冒险</string>
+    <string name="coop_switch_together_hint">所有人在队长的世界中游玩；成员各自的存档将停用</string>
+    <string name="coop_party_mods">使用队伍的玩法选项</string>
+    <string name="coop_party_mods_hint">关闭队伍未启用的玩法选项，然后重新连接</string>
+    <string name="coop_party_mods_cant">无法使用队伍的玩法选项：%1$s</string>
+    <string name="coop_party_mods_match">你的玩法选项现已与队伍一致：请选择“重新连接”</string>
+    <string name="coop_party_mods_done">完成：你的玩法选项已同步为队伍设置。正在重新连接</string>
+    <string name="coop_mods">你的在线玩法选项</string>
+    <string name="coop_mods_hint">队伍中所有人均按队长的设置游玩：改变游戏玩法的选项必须保持一致</string>
+    <string name="coop_mods_none">无</string>
+    <string name="coop_mod_problems">因玩法选项不符而被拒绝：%1$s</string>
+    <string name="coop_retry">重新连接</string>
+    <string name="coop_rules">服务器规则</string>
+    <string name="coop_rules_wait">正在查询服务器…</string>
+    <string name="coop_forget">忘记</string>
+    <string name="coop_use">使用</string>
+    <string name="coop_unsupported_jpn">在线合作暂不支持日版游戏，需要美版或欧版游戏。</string>
+    <string name="coop_seed_share">邀请好友游玩此种子</string>
+    <string name="coop_seed_share_hint">将你的种子、服务器和好友代码作为文本发送。对方的应用会生成相同游戏并向你发送邀请</string>
+    <string name="coop_seed_text">来和我在线一起玩这个《风之杖 HD》随机化种子吧！Android 端：复制此段文本，然后打开 游戏 > 在线联机 > 游玩好友的种子。</string>
+    <string name="coop_seed_play">游玩好友的种子</string>
+    <string name="coop_seed_play_hint">粘贴好友发来的文本（或其永久链接）：本应用将生成相同的随机化游戏并加入对方</string>
+    <string name="coop_seed_none">此文本中没有永久链接。请让好友重新发送种子（使用“邀请好友游玩此种子”）。</string>
+    <string name="coop_seed_region">你的好友游玩的是 %1$s 版本，而你是 %2$s 版本。种子仅在相同游戏版本间兼容。</string>
+    <string name="coop_seed_ask_make">要根据好友的种子生成随机化游戏“%1$s”吗？应用将重启并准备游戏，耗时几分钟。你的其他游戏和存档会保留。</string>
+    <string name="coop_seed_ask_made">你已经生成过此种子：“%1$s”。现在就玩吗？应用将重启。</string>
+    <string name="coop_seed_ask_server">通过服务器 %1$s 联机。</string>
+    <string name="coop_seed_ask_invite">联网后，你的好友 %1$s 将收到邀请。</string>
+    <string name="coop_seed_go">开始</string>
+    <string name="coop_seed_invited">已向 %1$s 发送邀请</string>
+    <string name="coop_cross">所有玩家都需要相同的游戏区域与版本（随机化游戏还需相同种子）。支持与 PC 版跨平台联机。</string>
+    <string name="coop_tunic_0">绿色</string>
+    <string name="coop_tunic_1">红色</string>
+    <string name="coop_tunic_2">蓝色</string>
+    <string name="coop_tunic_3">紫色</string>
+    <string name="opt_grass">草地绘制距离</string>
+    <string name="opt_grass_hint">不绘制远离镜头的高草。在较慢的手机上，于草木茂密处（如森林圣地）可大幅减轻负载</string>
+    <string-array name="grass_distances">
+        <item>全部（原版）</item>
+        <item>远</item>
+        <item>中</item>
+        <item>近</item>
+    </string-array>
+    <string name="save_page">第 %1$d / %2$d 页</string>
+    <string name="opt_save_pages">存档分页</string>
+    <string name="opt_save_pages_hint">在存档选择界面，使用 ◀ 和 ▶（手柄 L 与 R，X 对应 +）可切换每页 3 个存档的更多页面。关闭：仅保留当前页，其余页面数据仍会保存。栏上的 + 可新增一页。</string>
+    <string name="file_target">更改应用于：%1$s</string>
+    <string name="file_page">第 %1$d 页</string>
+    <string name="file_empty">空</string>
+    <string name="file_page_row">页码</string>
+    <string name="file_page_row_hint">下方设置将更改哪一页的存档。游戏仍停留在当前页</string>
+    <string name="file_in_use">使用中</string>
+    <string name="page_loading">正在加载 %1$s，存档 %2$d…</string>
+    <string name="opt_ask_game">启动时询问游玩哪个游戏</string>
+    <string name="opt_ask_game_hint">有随机化或在线游戏时：在游戏启动前询问。关闭：直接启动上次游玩的游戏，其余游戏作为分页显示在存档选择界面</string>
+    <string name="opt_ask_game_hint_rando">有随机化游戏时：在游戏启动前询问。关闭：直接启动上次游玩的游戏，其余游戏作为分页显示在存档选择界面</string>
+    <string name="pages_manage">管理分页</string>
+    <string name="pages_manage_hint">在存档选择界面用 + 创建的分页；可删除不需要的页面</string>
+    <string name="pages_manage_about">每页包含三个存档。点击某一页即可删除。使用中的页面无法删除：请先在存档选择界面切换到其他页。</string>
+    <string name="pages_delete_title">删除第 %1$d 页？</string>
+    <string name="pages_delete_message">该页的存档（%1$s）、即时存档及各存档的独立设置将被永久删除。其后的页面将依次前移一页。</string>
+    <string name="pages_delete">删除</string>
+    <string name="pages_in_use">这是当前使用中的页面。请先在存档选择界面切换到其他页。</string>
+    <string name="pages_busy">存档选择界面正在显示其他游戏的存档，暂无法操作。</string>
+    <!-- 0.9.9g additions -->
+    <string name="opt_depth_of_field">景深效果</string>
+    <string name="opt_depth_of_field_hint">游戏自带的远景虚化（部分场景含近景虚化）。关闭：画面全局保持清晰锐利</string>
+    <string name="opt_game_fxaa">边缘抗锯齿</string>
+    <string name="opt_game_fxaa_hint">游戏自带的边缘平滑处理。关闭：画面更锐利但锯齿更明显，适合高分辨率下关闭</string>
+    <string name="opt_earlier">历史存档</string>
+    <string name="opt_earlier_hint">回退到更早版本的游戏存档（应用会自动保留最近 5 份，间隔至少 10 分钟）</string>
+    <string name="earlier_none">暂无历史存档：游戏覆盖旧存档时，应用会自动备份一份。</string>
+    <string name="earlier_ask">回退到此存档？这会替换全部三个游戏存档位并重启游戏。当前存档会保留在此列表中。即时存档与照片不受影响。</string>
+    <string name="earlier_go">回退</string>
+    <string name="save_failed_title">保存失败</string>
+    <string name="save_failed">即使游戏提示已保存，实际未能写入存档文件。你之前的存档仍然完好。\n\n请释放一些存储空间后再重新保存。</string>
+    <string name="opt_voices_volume">角色语音音量</string>
+    <string name="opt_voices_volume_hint">林克与各角色的呼喊语音，范围从静音到 2 倍音量</string>
+    <string name="opt_ambience_volume">环境音量</string>
+    <string name="opt_ambience_volume_hint">海浪、风声、海岸与熔岩等环境音，范围从静音到 2 倍音量</string>
+    <string name="opt_avoid_fastest_cores">避开最高主频核心</string>
+    <string name="opt_avoid_fastest_cores_hint">部分设备上可减少发热与耗电：游戏不占用 CPU 最高频大核。若游戏变卡请关闭此项</string>
+    <string name="avoid_fastest_cores_equal">此设备无需开启：所有 CPU 核心频率相同</string>
+    <string name="avoid_fastest_cores_small">此设备不可用：避开最高频核心后性能不足以流畅运行</string>
+    <string name="avoid_fastest_cores_unknown">此设备不可用：系统未提供 CPU 核心频率信息</string>
+</resources>

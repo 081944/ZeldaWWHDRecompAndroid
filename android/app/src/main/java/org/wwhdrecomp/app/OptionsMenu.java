@@ -1488,6 +1488,8 @@ final class OptionsMenu extends Dialog {
         for (int l : langs) if (l != 0) menuLangs.add(l);
         int ru = java.util.Arrays.asList(MainActivity.MENU_LANGUAGES).indexOf("ru");   // Russian (res/values-ru)
         if (ru >= 0 && !menuLangs.contains(ru)) menuLangs.add(ru);
+        int zh = java.util.Arrays.asList(MainActivity.MENU_LANGUAGES).indexOf("zh");   // Chinese (res/values-zh)
+        if (zh >= 0 && !menuLangs.contains(zh)) menuLangs.add(zh);
         String[] menuNames = new String[menuLangs.size()];
         int curMenu = 0;
         for (int i = 0; i < menuNames.length; i++) {

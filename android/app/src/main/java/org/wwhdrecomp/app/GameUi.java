@@ -780,8 +780,18 @@ final class GameUi {
                     1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2.2f, -300}));
         }
 
+        private static boolean hasCjk(CharSequence s) {
+            for (int i = 0; i < s.length(); i++) {
+                if (s.charAt(i) >= 0x2E80) return true;
+            }
+            return false;
+        }
+
         private boolean game() {
-            return GameFont.MSG.isReady(getContext(), () -> { laidOutFor = -1; requestLayout(); invalidate(); });
+            CharSequence t = getText();
+            if (t != null && hasCjk(t)) return false;
+            if (!GameFont.MSG.isReady(getContext(), () -> { laidOutFor = -1; requestLayout(); invalidate(); })) return false;
+            return t == null || GameFont.MSG.hasAll(t.toString());
         }
 
         // a new text is measured and drawn again: TextView's setText does that only through its own layout, which
