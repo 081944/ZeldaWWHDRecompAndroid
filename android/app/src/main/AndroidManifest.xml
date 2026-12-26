@@ -26,6 +26,14 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- rumble on this device while playing by touch -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Unified external storage (/sdcard/Games/ZeldaWWHD/): the native runtime reads game files
+         and writes saves directly by path, so Android 11+ needs All files access. -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
     <!-- Mods > Sing the songs (asked when it is switched on): the sound is analysed, never recorded -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- singing by microphone is optional: no implied hardware requirement (from the original project, a0e1a688) -->
@@ -50,6 +58,7 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:isGame="true"
         android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
         android:theme="@style/AppTheme">
         <!-- the performance / battery game modes the app supports (res/xml/game_mode_config.xml) -->
         <meta-data android:name="android.game_mode_config" android:resource="@xml/game_mode_config" />

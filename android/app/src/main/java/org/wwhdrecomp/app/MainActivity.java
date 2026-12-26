@@ -170,6 +170,42 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
 
     // online co-op (upstream's, issue #444): its marks over the picture while a session runs, and what it tells the
     // player (joined, left, invitations, refusals) as short messages
+    private static boolean storagePermSkipped;
+    private boolean awaitingStoragePerm;
+
+    private void showStoragePermissionPrompt() {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        int pad = (int) (24 * getResources().getDisplayMetrics().density);
+        box.setPadding(pad, pad, pad, pad);
+        TextView t = cardText();
+        t.setText(getString(R.string.storage_perm_text, GameStorage.defaultExternalGameRoot().getAbsolutePath()));
+        box.addView(t);
+        box.addView(cardButton(getText(R.string.storage_perm_allow), v -> requestAllFilesAccess()), cardButtonLp());
+        box.addView(cardButton(getText(R.string.storage_perm_skip), v -> {
+            storagePermSkipped = true;
+            recreate();
+        }), cardButtonLp());
+        setContentView(seaScreen(box));
+    }
+
+    private void requestAllFilesAccess() {
+        awaitingStoragePerm = true;
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.R) {
+            try {
+                startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,
+                        android.net.Uri.parse("package:" + getPackageName())));
+            } catch (RuntimeException e) {
+                startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION));
+            }
+        } else {
+            requestPermissions(new String[] {
+                android.Manifest.permission.READ_EXTERNAL_STORAGE,
+                android.Manifest.permission.WRITE_EXTERNAL_STORAGE
+            }, 1003);
+        }
+    }
+
     private CoopOverlay coopOverlay;
     // a friend's seed made from their text (OptionsMenu.coopSeedFrom): their friend code, invited once this game is on
     // their server (then forgotten)
@@ -251,6 +287,12 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
         // the decor kept the game's view clear of the camera cutout, a black strip beside it); the menus keep clear of
         // the cutout themselves (OptionsMenu, FullMap)
         getWindow().setDecorFitsSystemWindows(false);
+        // Request All files access before loading libwwhd.so so WWHD_RELEASE, wwhd.env, game files,
+        // and saves all resolve to /sdcard/Games/ZeldaWWHD/ from the start.
+        if (!libraryLoaded && !GameStorage.hasAllFilesAccess(this) && !storagePermSkipped) {
+            showStoragePermissionPrompt();
+            return;
+        }
         // testing (debug builds): --es bench "fg,show" runs the graphics benchmark at this start
         String benchExtra = debuggable() && !libraryLoaded ? getIntent().getStringExtra("bench") : null;
         // testing (not in published releases): --es shader_tour <slot> plays by itself (ShaderTour); with
@@ -305,7 +347,9 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
             if (Os.getenv("WWHD_DUMP_SHADERS") == null) Backup.deleteTree(new File(baseDir(), "shaders"));
             // the game's release (meta.xml) before the library loads: its address constants are worked out then
             // (release.cpp boot_release; online co-op's file-level ones)
-            setenv("WWHD_RELEASE", PadLink.release(PadLink.gameId(new File(gameDir()).getParentFile())));
+            String extraGameDir = debuggable() ? getIntent().getStringExtra("gameDir") : null;
+            File releaseBase = extraGameDir != null ? new File(extraGameDir).getParentFile() : baseDir();
+            setenv("WWHD_RELEASE", PadLink.release(PadLink.gameId(releaseBase)));
             System.loadLibrary("wwhd");
             libraryLoaded = true;
         }
@@ -405,8 +449,7 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
     }
 
     File baseDir() {
-        File f = getExternalFilesDir(null);
-        return f != null ? f : getFilesDir();
+        return GameStorage.baseDir(this);
     }
 
     // ------------------------------------------------------------------ Android TV
@@ -878,7 +921,7 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
     String gameDir() {
         String extra = debuggable() ? getIntent().getStringExtra("gameDir") : null;
         if (extra != null) return extra;
-        return new File(baseDir(), "game").getAbsolutePath();
+        return GameStorage.gameDir(this).getAbsolutePath();
     }
 
     private void applyEnvironment() {
@@ -1457,6 +1500,8 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
         // internal storage (Android 16 with AOSP DocumentsUI, on a Snapdragon and a Unisoc device)
         if (picker) box.addView(cardButton(getText(R.string.setup_extract_files), v -> pickDiscFiles()), cardButtonLp());
         if (tv || !picker) box.addView(cardButton(getText(R.string.tv_import_button), v -> extractFromImportDir()), cardButtonLp());
+        if (!GameStorage.hasAllFilesAccess(this))
+            box.addView(cardButton(getText(R.string.storage_perm_allow), v -> requestAllFilesAccess()), cardButtonLp());
         box.addView(cardButton(getText(R.string.setup_retry), v -> checkAndStart()), cardButtonLp());
         // without game files too: this device as another's GamePad or screen (a TV: its screen only; a phone or
         // tablet runs the game and is the GamePad, the TV needs no game files and no compile)
@@ -3528,6 +3573,18 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
     protected void onResume() {
         super.onResume();
         resumed = true;
+        if (awaitingStoragePerm && GameStorage.hasAllFilesAccess(this)) {
+            awaitingStoragePerm = false;
+            storagePermSkipped = false;
+            if (!libraryLoaded) {
+                recreate();
+                return;
+            }
+            if (!started) {
+                restartApp();
+                return;
+            }
+        }
         updateDrcDisplay();
         if (started) {
             Native.setPaused(false);
@@ -4101,7 +4158,9 @@ public final class MainActivity extends Activity implements SurfaceHolder.Callba
 
     // dk == null: fd is a .wua archive
     private void runExtraction(int fd, byte[] dk, byte[] ck) {
-        File base = baseDir(), work = new File(base, "game-extracting"), game = new File(gameDir());
+        File base = baseDir(), work = new File(base, "game-extracting"), game = new File(base, "game");
+        //noinspection ResultOfMethodCallIgnored
+        base.mkdirs();
         askNotifications();
         boolean ok = WorkService.Work.start(this, WorkService.Work.EXTRACT, () -> {
             Backup.deleteTree(work);

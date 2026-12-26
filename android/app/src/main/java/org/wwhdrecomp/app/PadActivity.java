@@ -1118,8 +1118,7 @@ public final class PadActivity extends Activity {
     }
 
     File baseDir() {
-        File f = getExternalFilesDir(null);
-        return f != null ? f : getFilesDir();
+        return GameStorage.baseDir(this);
     }
 
     // ---- files to the TV

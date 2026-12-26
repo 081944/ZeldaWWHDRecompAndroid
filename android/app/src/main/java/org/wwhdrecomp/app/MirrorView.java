@@ -65,7 +65,7 @@ final class MirrorView extends View {
 
     /** tests: what came, as files in Android/data/.../files/mirror_dump (only while mirror_dump.on is there) */
     static void dump(Context c, String name, byte[] data) {
-        java.io.File base = c.getExternalFilesDir(null), d = new java.io.File(base, "mirror_dump");
+        java.io.File base = GameStorage.baseDir(c), d = new java.io.File(base, "mirror_dump");
         if (!new java.io.File(base, "mirror_dump.on").exists() || (!d.isDirectory() && !d.mkdirs())) return;
         try (java.io.FileOutputStream o = new java.io.FileOutputStream(new java.io.File(d, name))) {
             o.write(data);
@@ -333,7 +333,7 @@ final class MirrorView extends View {
         }
         long now = android.os.SystemClock.uptimeMillis();
         if (dirty && !BuildConfig.PUBLIC_RELEASE && now - dumpAt > 3000 && quads.length > 0) {  // tests (dump): it in software
-            java.io.File base = getContext().getExternalFilesDir(null);
+            java.io.File base = GameStorage.baseDir(getContext());
             if (base != null && new java.io.File(base, "mirror_dump.on").exists()) {
                 dumpAt = now;
                 dirty = false;

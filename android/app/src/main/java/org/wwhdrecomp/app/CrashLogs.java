@@ -27,8 +27,7 @@ final class CrashLogs {
     private CrashLogs() {}
 
     static File dir(Context c) {
-        File f = c.getExternalFilesDir(null);
-        return new File(f != null ? f : c.getFilesDir(), "captures");
+        return new File(GameStorage.baseDir(c), "captures");
     }
 
     // also the names before 0.6 (crash-YYYYmmdd-HHMMSS.log)
@@ -93,9 +92,7 @@ final class CrashLogs {
                     then.run();
                 });
         // a mod pack may be why the game doesn't start: start without them (their files stay)
-        File base = a.getExternalFilesDir(null);
-        if (base == null) base = a.getFilesDir();
-        final File packsBase = base;
+        final File packsBase = GameStorage.baseDir(a);
         if (ModPacks.countOn(packsBase, prefs) > 0)
             d.button(R.string.crash_without_packs, () -> {
                 ModPacks.turnAllOff(packsBase, prefs);

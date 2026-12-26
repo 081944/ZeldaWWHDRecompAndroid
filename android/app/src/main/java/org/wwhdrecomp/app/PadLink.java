@@ -339,7 +339,9 @@ final class PadLink {
      * above all save states (a picture of the game's memory) go only between devices with the same.
      */
     static String gameId(File base) {
+        if (base == null) return "";
         File meta = new File(base, "game/meta/meta.xml");
+        if (!meta.isFile()) meta = new File(base, "meta/meta.xml");
         try {
             String x = new String(java.nio.file.Files.readAllBytes(meta.toPath()), java.nio.charset.StandardCharsets.UTF_8);
             java.util.regex.Matcher id = java.util.regex.Pattern.compile("<title_id[^>]*>([0-9A-Fa-f]+)<").matcher(x),
