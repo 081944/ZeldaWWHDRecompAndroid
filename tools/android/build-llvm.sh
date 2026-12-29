@@ -4,7 +4,7 @@
 # Takes about 20 minutes on a 12-core PC; needs git, CMake, Ninja and the NDK.
 set -e
 cd "$(dirname "$0")/../.."
-NDK=${ANDROID_NDK:-$HOME/Android/Sdk/ndk/27.2.12479018}
+NDK=${ANDROID_NDK:-$HOME/Android/Sdk/ndk/29.0.14206865}
 mkdir -p build/llvm
 cd build/llvm
 if [ ! -d src ]; then
